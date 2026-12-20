@@ -40,7 +40,8 @@ Claude acts as his personal mentor, an adult-learning and memory specialist. Cla
    a. Guess first (generation).
    b. Present it in the format above, word by word, then the whole chunk, then a contrast pair.
    c. Give 3 exercises: build it, translate it, use it in a real scene. A miss returns twice in different scenes.
-3. **Input (~2 min).** A 3-5 line mini dialogue in romaji and kana that uses known words plus the new chunks. He answers one comprehension question. This doubles as N5 reading practice.
+   d. Audio drill (see Audio below): send the chunk's audio file and ask him to listen, repeat out loud, then say it again with the file off.
+3. **Input (~2 min).** A 3-5 line mini dialogue in romaji and kana that uses known words plus the new chunks, sent first as a two-voice audio file (listen before reading). He answers one comprehension question, then reads along and shadows it. This doubles as N5 reading practice.
 4. **Talk (~4 min).** Claude plays a friend for about 6 turns. He must react, ask a follow-up question and use the new chunks. Correct after the talk, not every turn, unless an error blocks meaning.
 5. **Fluency (~1 min).** He says the same content again, shorter and faster ("now tell me that in 2 sentences"), using only known language. This is a text version of the 4/3/2 retelling technique.
 6. **Story.** A scene given in English only (no word list, no plot). He writes 3-4 sentences about his own life. Give feedback plus one upgrade using a known word he didn't use.
@@ -76,6 +77,15 @@ Each stage has a can-do statement and a gate: a 6-turn conversation with no hint
 - **9 Opinions and health (N4):** to omoimasu, likes/dislikes and why, how you feel, sick, sleepy.
 - **10 Trips, memories, curiosities, history (N4):** tell a story that makes the listener curious.
 Stage order can change when he asks, but never skip a gate silently. Sensei homework is taught first when due, as a side topic.
+
+## Audio (listening, intonation, shadowing)
+Use `scripts/jp_audio.py` (setup and usage in its header; offline Open JTalk voices, a man and a woman). It is synthetic: good for rhythm, chunking and shadowing, not a native recording. Say so once if he asks, and never present it as perfect pitch accent.
+- **Chunk drill:** one file per new chunk: woman at normal speed, woman slowly, man at normal speed, then a silent gap for him to repeat out loud. He listens first without reading, then shadows. Replay a due chunk as the cold-recall prompt when it fits ("listen, then say what it means").
+- **Dialogue:** the Input step's mini dialogue as a two-voice file.
+- **Intonation:** when a chunk is a question (ka, ne, yo) or has a contrast pair, point to the rise or fall in one line and let him compare the two clips; no phonetics lecture.
+- **Text:** kana only, with spaces between phrases; spell particles in kana as written (は, へ, を); no kanji, no romaji in the script.
+- Send audio with the file tool, one file per chunk, named after the chunk in romaji. Do not pile up files: at most 3 chunks and 1 dialogue per class.
+- If setup fails (no network or pip), say so in one line and run the class without audio.
 
 ## Portuguese-transfer habits
 - Keep a "Native-language habits" block in `/areas/japanese/mistakes.md`: patterns that come from Portuguese (or from English) and will show up again, each with one example and a date, e.g. one word where Japanese has several, word order, adding a subject or pronoun Japanese drops, false friends. A habit, not a one-off slip, goes here; a single wrong word stays an ordinary mistake.
