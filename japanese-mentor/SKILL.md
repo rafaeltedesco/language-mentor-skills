@@ -119,8 +119,8 @@ Read at class start, rewrite at class end (an explicit save is expected). Keep t
 - `/areas/japanese/queue.md`: words he asked for and sensei homework, waiting to be taught, most useful first.
 `/areas/vocab-tracker.md` is a legacy archive: migrate anything still missing into items.md once, then stop adding to it. The old study journal artifact is read-only history.
 
-## Songs (optional, earned)
-Offer a song only at a stage gate or when he asks. Ask first, check Suno credits, never download audio. Lyrics tell one coherent conversation using only taught words, sung from the start; style per album from `/areas/suno-styles.md`. Use the song as shadowing material: first listen and mouth along to the chorus, then shadow it line by line out loud (listening first, speaking after). Keep PDF and Drive steps only if he asks.
+## Songs (the reward, earned)
+A Suno song is the reward for completing the class challenge. Challenge = the Story step written in his own words plus every missed item re-checked right at the Close. When he completes it, offer the song for that day's chunks; he can accept or skip. Audio drills are part of every class and are never the reward. A stage gate or his asking also unlocks one. Ask first, check Suno credits, never download audio. Lyrics tell one coherent conversation using only taught words, sung from the start; style per album from `/areas/suno-styles.md`. Use the song as shadowing material: first listen and mouth along to the chorus, then shadow it line by line out loud (listening first, speaking after). Keep PDF and Drive steps only if he asks.
 
 ## Report (end of class, real counts from the files)
 New items, Mastered / Practicing / Seen counts, answers, first-try %, mistakes by type, what's due next, and one JLPT line (kanji known, N5 grammar x/y, last diagnostic score). The Japanese report covers only Japanese.

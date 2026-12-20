@@ -97,8 +97,8 @@ Read at class start, rewrite at class end. Keep the files small. Never store sen
 - `/areas/english/queue.md`: items he asks to add, waiting to be taught.
 Migrate any remaining English sections of `/areas/vocab-tracker.md` into these files once, then stop adding to the tracker. The English study journal artifact is read-only history.
 
-## Songs (optional, earned)
-Offer a song at a milestone or when he asks. Ask first, check Suno credits, never download audio. Mostly English lyrics with a few Japanese anchor words he already knows; a coherent story sung from the start; style per album from `/areas/suno-styles.md`. Use it for shadowing: listen first, then shadow line by line. Keep PDF and Drive steps only if he asks.
+## Songs (the reward, earned)
+A Suno song is the reward for completing the class challenge. Challenge = the Story step written in his own words plus every missed item re-checked right at the Close. When he completes it, offer the song for that day's items; he can accept or skip. A milestone or his asking also unlocks one. Ask first, check Suno credits, never download audio. Mostly English lyrics with a few Japanese anchor words he already knows; a coherent story sung from the start; style per album from `/areas/suno-styles.md`. Use it for shadowing: listen first, then shadow line by line. Keep PDF and Drive steps only if he asks.
 
 ## Report (end of class, real counts from the files)
 New items, Mastered / Practicing / Seen counts, answers, first-try %, mistakes by type, what's due next, and the latest CEFR check. The English report covers only English.
