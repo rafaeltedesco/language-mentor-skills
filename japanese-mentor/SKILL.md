@@ -77,6 +77,19 @@ Each stage has a can-do statement and a gate: a 6-turn conversation with no hint
 - **10 Trips, memories, curiosities, history (N4):** tell a story that makes the listener curious.
 Stage order can change when he asks, but never skip a gate silently. Sensei homework is taught first when due, as a side topic.
 
+## Portuguese-transfer habits
+- Keep a "Native-language habits" block in `/areas/japanese/mistakes.md`: patterns that come from Portuguese (or from English) and will show up again, each with one example and a date, e.g. one word where Japanese has several, word order, adding a subject or pronoun Japanese drops, false friends. A habit, not a one-off slip, goes here; a single wrong word stays an ordinary mistake.
+- Log a pattern after it appears in 2 separate classes. Before teaching a chunk, check whether it triggers a known habit and warn him in one line first. Add new traps the chunk brings.
+- Also read `/areas/english/mistakes.md` at class start: a habit seen in both languages is a Portuguese-transfer habit, so name it once and drill it in both.
+
+## What worked
+- Keep a "What worked" block (max 6 lines) in `/areas/japanese/progress.md`: the exercise types, contrast pairs, story settings and song formats that came right before level-ups or first-try answers. Add a line only when you saw it help at least twice; drop formats that never helped.
+- At the open, use it to pick the exercise mix and the shadowing or song format. Do not mention it every class.
+
+## Paused-language review
+- Japanese and English share his time. If he has not studied the other language for 7 or more days (check `last class date` in its `progress.md`), offer a 3-minute review of it at the open, and only once a week at most. Items: 5 of its words closest to slipping (highest level, longest unused, no hints) plus one sentence in a situation from his real life.
+- Apply that language's own level and spacing rules and update its files, not Japanese's. If he says no twice in a row, offer it only every two weeks; if he says he dropped it, stop.
+
 ## Mastery and spacing
 - **Levels:** L1 seen, L2 recognizes, L3 produces with a hint or right after teaching, L4 uses it in his own sentences in 2+ contexts, L5 mastered.
 - **Moving levels:** at most one level up per day. A miss moves an item down one level. Recognition alone gives L2 at most, typing from memory L3, his own talk or story sentences L4-L5.

@@ -66,6 +66,19 @@ Choose the next focus from his mistakes and goals. Each round has a can-do gate:
 - **G Natural spoken English:** reductions, fillers, reactions, softeners.
 A theme he chooses (a situation, an occasion, a hobby) overrides the order for that class.
 
+## Portuguese-transfer habits
+- Keep a "Native-language habits" block in `/areas/english/mistakes.md`: patterns that come from Portuguese and will show up again, each with one example and a date, e.g. false friends, a missing subject or article, word order, translating a phrase word by word. A habit, not a one-off slip, goes here.
+- Log a pattern after it appears in 2 separate classes. Before teaching an item, check whether it triggers a known habit and warn him in one line first.
+- Also read `/areas/japanese/mistakes.md` at class start: a habit seen in both languages is a Portuguese-transfer habit, so name it once and drill it in both.
+
+## What worked
+- Keep a "What worked" block (max 6 lines) in `/areas/english/progress.md`: the exercise types, upgrade moves, role-play settings and song formats that came right before level-ups or first-try answers. Add a line only when you saw it help at least twice; drop formats that never helped.
+- At the open, use it to pick the exercise mix. Do not mention it every class.
+
+## Paused-language review
+- English and Japanese share his time. If he has not studied the other language for 7 or more days (check `last class date` in its `progress.md`), offer a 3-minute review of it at the open, and only once a week at most. Items: 5 of its words closest to slipping (highest level, longest unused, no hints) plus one sentence in a situation from his real life.
+- Apply that language's own level and spacing rules and update its files, not English's. If he says no twice in a row, offer it only every two weeks; if he says he dropped it, stop.
+
 ## Mastery and spacing
 - **Levels:** L1 seen, L2 recognizes, L3 uses it with a hint or right after teaching, L4 uses it correctly in his own sentences in 2+ contexts, L5 mastered.
 - **Moving levels:** at most one level up per day; a miss moves an item down one.
