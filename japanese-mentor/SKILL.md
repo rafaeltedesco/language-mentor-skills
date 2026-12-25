@@ -54,7 +54,7 @@ Kana and kanji need repetition like vocabulary; asking about them once in class 
 - Each script shows its total, a Seen count and a Mastered count, with a progress ring and a special prize (a seal per script, and a grand prize for all three).
 - Per script: review due characters first, then rounds of 5 new ones (see, pick, listen, type), then an optional drill. Same spacing and Mastered rule as words.
 - Presentation: a large character tile beside its picture, the sound, and a one-line memory hint. A chart per script colors each character as new, seen or mastered; tapping one shows its card and plays it.
-- Writing practice: the learner draws up to 5 characters on a pad, first tracing with stroke order, then from memory, with each stroke checked for shape, order and direction. It is tracked apart (documents with `draw` in `progress`) and does not count toward Mastered. Stroke data such as KanjiVG (CC BY-SA 3.0) needs attribution.
+- Writing practice: the learner draws up to 5 characters on a pad, first tracing with stroke order, then from memory, with each stroke checked for shape, order and direction. A miss comes back until drawn cleanly, then on later days; writing mastery means drawn from memory on 3 different days with no miss since. It is tracked apart (documents with `draw` in `progress`) and does not count toward typed Mastered. Stroke data such as KanjiVG (CC BY-SA 3.0) needs attribution.
 - Kana and kanji counts stay separate from the word goal and the daily song.
 - In the database they are documents in `progress` with `script` (`h`, `k`, `j`), `kid` and `ch`, and no `word` field.
 
