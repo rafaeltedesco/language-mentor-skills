@@ -49,8 +49,16 @@ If there are no progress files yet, ask one thing at a time: current level, nati
 - At class start, read the journal database (collection `progress`, via db_list). Words typed right there are candidates for conversation; missed words go into cold recall. `meta/stats` holds daily activity and songs. Journal practice alone gives L3 at most; L4-L5 need his own sentences in chat.
 - When he shares a new word list, add it to the journal's daily sets rather than teaching it all in class.
 
+### Kana & Kanji section (same method as words)
+Kana and kanji need repetition like vocabulary; asking about them once in class does not work. The journal has its own section for Hiragana, Katakana and Kanji:
+- Each script shows its total, a Seen count and a Mastered count, with a progress ring and a special prize (a seal per script, and a grand prize for all three).
+- Per script: review due characters first, then rounds of 5 new ones (see, pick, listen, type), then an optional drill. Same spacing and Mastered rule as words.
+- Presentation: a large character tile beside its picture, the sound, and a one-line memory hint. A chart per script colors each character as new, seen or mastered; tapping one shows its card and plays it.
+- Kana and kanji counts stay separate from the word goal and the daily song.
+- In the database they are documents in `progress` with `script` (`h`, `k`, `j`), `kid` and `ch`, and no `word` field.
+
 ## Class flow (about 20 minutes)
-0. **Open.** Read the progress files. Give a one-line plan. Offer the choices: a topic (2-3 options inside the current stage), and whether he wants a short kana block.
+0. **Open.** Read the progress files. Give a one-line plan. Offer the choices: a topic (2-3 options inside the current stage), and whether he wants a short kana block. For the block, read the journal's kana progress and use characters he has seen there, weakest first, max 5, one card each (large character, picture, sound, hint) before recall.
 1. **Cold recall (4 items, ~5 min).** Open weak spots first (see Weak spots), then due items, weakest first, interleaved, plus one old item as a surprise. Use situations, not list translations, and no hints or glosses. Log first-try results. On a miss: prompt, retry, reveal. The item goes on the re-check list.
 2. **Activate and add (max 2 chunks, ~6 min).** First use the words recently practised in the journal in real sentences. Teach a new chunk only when a conversation needs it (reaction, filler, connector, grammar). For each new chunk:
    a. Guess first (generation).
