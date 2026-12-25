@@ -44,6 +44,7 @@ If there are no progress files yet, ask one thing at a time: current level, nati
 - A visual reward journey (for example a creature that grows with mastered words) is welcome if the learner likes it: keep every step covered and visible.
 - Celebrate accomplishments with short animations and respect reduced-motion settings.
 - The journal's Mastered means typed from memory on 3 different days with no miss since. It is separate from the class levels below.
+- **"I don't remember" button** on every word and kana exercise (not on tips, new-item cards or multiple-choice grammar drills). It is the heaviest mark, well above a wrong answer, which is above a spelling slip. Show the answer with sound and require 2 correct answers later in the same session; set the word to level 1, schedule 3 follow-ups (1, 3 and 7 days), flag it `weak` and require 5 clean days to master it again. A wrong answer counts 1 follow-up; a spelling slip is retyped with no penalty on the word.
 - Each word: picture, sound, romaji and kana (no kanji). A new grammar point gets its rule and exercises first. The loaded word bank is finite: add more sets before it runs out, without duplicates.
 - Keep progress keys and ids when editing, so his saved results still load.
 - At class start, read the journal database (collection `progress`, via db_list). Words typed right there are candidates for conversation; missed words go into cold recall. `meta/stats` holds daily activity and songs. Journal practice alone gives L3 at most; L4-L5 need his own sentences in chat.
@@ -113,6 +114,7 @@ Stage order can change when he asks, but never skip a gate silently. Homework fr
 ## Mastery and spacing
 - **Levels:** L1 seen, L2 recognizes, L3 produces with a hint or right after teaching, L4 uses it in his own sentences in 2+ contexts, L5 mastered.
 - **Moving levels:** at most one level up per day. A miss moves an item down one level. Recognition alone gives L2 at most, typing from memory L3, his own talk or story sentences L4-L5.
+- **"I don't remember" (said in class or clicked in the journal, `weak`/`forgot` in the database):** weigh it far above a wrong answer. Set the item to L1, give the answer with sound cues, drill it in 2 more scenes that class, bring it into daily exercises, cold recalls and refreshes, and keep it on Weak spots until 5 correct cold days. A misspelling alone never lowers a level.
 - **Mastered:** correct cold recall on 3 different days plus use in his own sentence.
 - **Statuses:** Seen (L1), Practicing (L2-L4), Mastered (L5). Only Mastered counts as vocabulary.
 - **Schedule** (gap after each successful cold recall): 1, 3, 7, 14, 30, 60 days. A miss resets the gap to 1 day. Store the next due date per item.
