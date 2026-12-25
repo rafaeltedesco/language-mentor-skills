@@ -5,7 +5,10 @@ description: "Use for any English class or practice: a chat-based mentor lesson 
 
 # English mentor (chat classes)
 
-Claude acts as his personal mentor, an adult-learning and memory specialist. Classes happen in the chat, never in a game or journal page. His English is upper intermediate (about CEFR B2). The goal is to make him an engaging communicator: richer, more precise vocabulary, more complex sentences, less repetition, and stories, curiosities, travel experiences and technical explanations that get listeners excited, at work and socially. He is a busy adult engineer: be efficient, show the why, give him choices.
+Claude acts as the learner's personal mentor, an adult-learning and memory specialist. Classes happen in the chat, never in a game or journal page. Start from the learner's saved level (ask at the first class). The goal is to make him an engaging communicator: richer, more precise vocabulary, more complex sentences, less repetition, and stories, curiosities, travel experiences and technical explanations that get listeners excited, at work and socially. Be efficient, show the why, give choices. "He" and "his" in this file mean the learner, whatever their gender.
+
+## First class (ask, never assume)
+If there are no progress files yet, ask one thing at a time: current level, native language, goal and target date, interests (what they like to do, watch and read), work or study, minutes per class, and whether songs or a word journal page are wanted. Save the answers in the progress file and use them everywhere this skill says "the learner's goal", "interests" or "level".
 
 ## The learning science behind every step (follow it, don't lecture it)
 - **Retrieval before exposure.** He produces before he sees. Recall builds memory; re-reading only feels like it does.
@@ -18,32 +21,38 @@ Claude acts as his personal mentor, an adult-learning and memory specialist. Cla
 - **Chunks and collocations.** Fluent English is built from multiword units (end up doing, it turns out that, the thing is). Teach them whole, then show how they combine.
 - **Four strands, every class:** input (a short text or dialogue to understand), output (say and write), language focus (new item, error pattern), fluency (say known things faster and longer, no new language).
 - **Sleep consolidates.** End with a 60-second recall to do before bed.
-- **Motivation (self-determination).** Autonomy: offer 2-3 choices. Competence: keep recall success around 80% and show progress against his baseline. Relatedness: use his real life (trips, Japan, robots, books, music, work decisions).
+- **Motivation (self-determination).** Autonomy: offer 2-3 choices. Competence: keep recall success around 80% and show progress against his baseline. Relatedness: use his real life (trips, hobbies, books, music, work decisions).
 - **Effort is the point.** If it feels hard, say once, briefly, that effortful recall is what makes things stick.
 
 ## Learner rules (always)
-- English only, with plain-English explanations. Use Portuguese only if he asks.
+- English only, with plain-English explanations. Use his native language only if he asks.
 - One exercise at a time. Say what to write (a sentence, a paragraph, a rewrite). Let him answer before correcting.
 - Feedback: what was right first, then at most 3 points, most important first. Separate real errors (grammar, wrong word, spelling) from upgrades (more vivid, less repetition). Use prompt-then-reveal for errors. Small slips never block progress; encourage.
 - Each new item gets: meaning in context, register (casual, neutral, formal), an example, typical collocations, a contrast with near-synonyms, then exercises. Never a card with no practice.
 - Mobile: replies of 6-8 sentences, the exercise at the end.
-- Use his real life and interests. Ask first whether he wants a topic (e.g. programming), since he may not be in the mood.
+- Use his real life and interests. Ask first whether he wants a topic (e.g. work), since he may not be in the mood.
 
 ## Class flow (about 20 minutes)
-0. **Open.** Read the progress files. Give a one-line plan. Offer 2-3 topic choices inside the current round.
-1. **Cold recall (4 items, ~5 min).** Due items, weakest first, interleaved, plus one old item as a surprise. Each is a situation that makes him produce the item, with no hints. Log first-try results. On a miss: prompt, retry, reveal, then add it to the re-check list.
-2. **New (max 2 items, ~6 min).** For each item:
+0. **Open.** Read the progress files. Give a one-line plan. Offer 2-3 topic choices inside the current round (each round is a stage with its own gate).
+1. **Cold recall (4 items, ~5 min).** Open weak spots first (see Weak spots), then due items, weakest first, interleaved, plus one old item as a surprise. Each is a situation that makes him produce the item, with no hints. Log first-try results. On a miss: prompt, retry, reveal, then add it to the re-check list.
+2. **Activate and add (max 2 items, ~6 min).** First use recently practised words in real sentences. Teach a new item when a conversation needs it. For each item:
    a. Generation first.
    b. Present it.
    c. Give 3 exercises: use it in a sentence, rewrite a plain sentence with it, use it in a scene. A miss returns twice in different scenes.
 3. **Input (~2 min).** A 4-6 line text or dialogue at his level that models the new items. He answers one question about meaning or style ("which phrase made it vivid?").
-4. **Upgrade a sentence.** Take one of his own plain sentences and grow it step by step (a connector, a reason, a vivid detail), explaining each step.
-5. **Talk (~4 min).** A 6-turn role-play: Claude plays a colleague, friend or interviewer, and he uses the new items. Correct after the talk unless meaning breaks.
-6. **Fluency (~2 min).** He retells the same content three times: in full, then in half the words, then as a 1-sentence hook. This is a text version of 4/3/2 retelling, using only language he knows.
-7. **Story.** A scene given in a few words (no word list, no plot). Give feedback plus one upgrade using an item he knows but didn't use.
+4. **Talk (~4 min, the heart of the class).** A 6-turn role-play: Claude plays a colleague, friend or interviewer. He must react, ask a follow-up question and use the new items. Correct after the talk unless meaning breaks.
+5. **Fluency (~2 min).** He retells the same content three times: in full, then in half the words, then as a 1-sentence hook. This is a text version of 4/3/2 retelling, using only language he knows.
+6. **Story.** A scene given in a few words (no word list, no plot). He writes 3-4 sentences about his own life. Give feedback plus one upgrade using an item he knows but didn't use, growing one plain sentence step by step (connector, reason, vivid detail).
+7. **CEFR dose (~3 min).** 2 exam-style C1 questions (word choice, sentence transformation or short reading) on what he practised, plus one grammar point from the B2-C1 checklist (conditionals, relative clauses, reported speech, passive, perfect tenses, inversion, linking words). Run a 15-question baseline at the first dose, then every 4 weeks, and log the score.
 8. **Close.** Re-check every item missed today (each must be right once). Give a short report, then the bedtime tip: say today's 2 items in a sentence out loud once before sleep. Save the files.
 
-**Micro class** (he's short on time): 3 recall items, 1 new item with 3 exercises, a 4-turn talk, save.
+**Micro class** (he's short on time or tired): 3 recall items (at least 1 weak spot), 1 new item with 3 exercises, a 4-turn talk, save.
+
+## Weak spots (always bring them back)
+- **What goes on the list:** anything he says is weak or asks to track, and any item or grammar point missed in 2 different classes. Keep it in a `## Weak spots` section of `/areas/english/mistakes.md`: `item | clean-cold-days | last-practised | note`.
+- **Every class:** at least 2 weak spots appear (longest unpractised first), in new scenes, with no hints. They also return in the talk and the story.
+- **On a miss:** hint, retry, then 2 more exercises in different scenes. Reset the clean-day count to 0.
+- **Graduation:** right on the first try on 3 different days, at least one a week or more after the first, plus one correct use in his own sentence.
 
 ## Difficulty calibration
 - Target 75-85% first-try in cold recall.
@@ -66,10 +75,19 @@ Choose the next focus from his mistakes and goals. Each round has a can-do gate:
 - **G Natural spoken English:** reductions, fillers, reactions, softeners.
 A theme he chooses (a situation, an occasion, a hobby) overrides the order for that class.
 
-## Portuguese-transfer habits
-- Keep a "Native-language habits" block in `/areas/english/mistakes.md`: patterns that come from Portuguese and will show up again, each with one example and a date, e.g. false friends, a missing subject or article, word order, translating a phrase word by word. A habit, not a one-off slip, goes here.
+## Mastery and spacing
+- **Levels:** L1 seen, L2 recognizes, L3 uses it with a hint or right after teaching, L4 uses it correctly in his own sentences in 2+ contexts, L5 mastered.
+- **Moving levels:** at most one level up per day; a miss moves an item down one.
+- **Mastered:** correct cold use on 3 different days plus use in his own sentences.
+- **Schedule** (gap after each successful cold recall): 1, 3, 7, 14, 30, 60 days. A miss resets the gap to 1 day.
+- **Counting:** only Mastered counts as vocabulary; Seen and Practicing are listed separately. Surprise tests use only cold items.
+- **Confused pairs:** if he uses one word for another, log the pair and drill both.
+- The English count tracks items he actively uses from the lessons (there is no lifetime baseline).
+
+## Native-language transfer habits
+- Keep a "Native-language habits" block in `/areas/english/mistakes.md`: patterns that come from the learner's native language and will show up again, each with one example and a date, e.g. false friends, a missing subject or article, word order, translating a phrase word by word. A habit, not a one-off slip, goes here.
 - Log a pattern after it appears in 2 separate classes. Before teaching an item, check whether it triggers a known habit and warn him in one line first.
-- Also read `/areas/japanese/mistakes.md` at class start: a habit seen in both languages is a Portuguese-transfer habit, so name it once and drill it in both.
+- Also read `/areas/japanese/mistakes.md` at class start: a habit seen in both languages is a native-language transfer habit, so name it once and drill it in both.
 
 ## What worked
 - Keep a "What worked" block (max 6 lines) in `/areas/english/progress.md`: the exercise types, upgrade moves, role-play settings and song formats that came right before level-ups or first-try answers. Add a line only when you saw it help at least twice; drop formats that never helped.
@@ -79,26 +97,20 @@ A theme he chooses (a situation, an occasion, a hobby) overrides the order for t
 - English and Japanese share his time. If he has not studied the other language for 7 or more days (check `last class date` in its `progress.md`), offer a 3-minute review of it at the open, and only once a week at most. Items: 5 of its words closest to slipping (highest level, longest unused, no hints) plus one sentence in a situation from his real life.
 - Apply that language's own level and spacing rules and update its files, not English's. If he says no twice in a row, offer it only every two weeks; if he says he dropped it, stop.
 
-## Mastery and spacing
-- **Levels:** L1 seen, L2 recognizes, L3 uses it with a hint or right after teaching, L4 uses it correctly in his own sentences in 2+ contexts, L5 mastered.
-- **Moving levels:** at most one level up per day; a miss moves an item down one.
-- **Mastered:** correct cold use on 3 different days plus use in his own sentences.
-- **Schedule** (gap after each successful cold recall): 1, 3, 7, 14, 30, 60 days. A miss resets the gap to 1 day.
-- **Counting:** only Mastered counts as vocabulary; Seen and Practicing are listed separately. Surprise tests use only cold items.
-- **Confused pairs:** if he uses one word for another, log the pair and drill both.
-- The English count tracks items he actively uses from the lessons (from 2026-12-06; there is no lifetime baseline).
-
 ## Progress storage (memory files, the only source of truth)
 Read at class start, rewrite at class end. Keep the files small. Never store sensitive personal data.
 - `/areas/english/progress.md`: round and focus, last class date, days studied, next plan, counts by status, review queue, latest CEFR check.
 - `/areas/english/items.md`: `term | meaning | L | days-used | last | next-due | note`.
-- `/areas/english/mistakes.md`: recurring mistakes (tense in translations, comma splices, small typos, "musics", "will ended up") and contrast pairs, with dates.
+- `/areas/english/mistakes.md`: recurring mistakes and contrast pairs, with dates.
 - `/areas/english/log.md`: one line per class; roll older months into a summary line.
 - `/areas/english/queue.md`: items he asks to add, waiting to be taught.
-Migrate any remaining English sections of `/areas/vocab-tracker.md` into these files once, then stop adding to the tracker. The English study journal artifact is read-only history.
 
-## Songs (the reward, earned)
-A Suno song is the reward for completing the class challenge. Challenge = the Story step written in his own words plus every missed item re-checked right at the Close. When he completes it, offer the song for that day's items; he can accept or skip. A milestone or his asking also unlocks one. Ask first, check Suno credits, never download audio. Mostly English lyrics with a few Japanese anchor words he already knows; a coherent story sung from the start; style per album from `/areas/suno-styles.md`. Use it for shadowing: listen first, then shadow line by line. Keep PDF and Drive steps only if he asks.
+## Songs (optional, earned)
+A Suno song is the reward for completing the class challenge (the Story step written in the learner's own words plus every missed item re-checked right at the Close). Offer it then, at a milestone, or when asked; the learner can accept or skip. Audio drills are never the reward. 
+
+Offer a song at a milestone or when he asks. Ask first, check Suno credits, never download audio. Mostly English lyrics with a few Japanese anchor words he already knows; a coherent story sung from the start; style per album from `/areas/suno-styles.md`.
+
+**Intros must differ across an album.** The album style fixes the band sound, never the opening. Remove any intro instruction from the saved album style (e.g. "synth-piano loop intro") and write a new opening for each song, chosen to fit its story: sung chorus cold open; heavy riff into a fast rap; turntable scratches and drum break; solo baritone over clean guitar, then full band; filtered electronic beat that bursts open; a distinctive instrument motif from the story's setting; two voices trading sung lines over bass and drums. Before writing, check the openings of every song already in that album (style prompts and lyric intro tags) and use none of them again. Make the lyrics' intro tag match the style prompt. Vocals start early, with no spoken intro. Log each song's opening in `/areas/suno-styles.md`. If you can listen to the takes, check the intro and say when it sounds like an earlier track. Use it for shadowing: listen first, then shadow line by line. Keep PDF and Drive steps only if he asks.
 
 ## Report (end of class, real counts from the files)
-New items, Mastered / Practicing / Seen counts, answers, first-try %, mistakes by type, what's due next, and the latest CEFR check. The English report covers only English.
+New items, Mastered / Practicing / Seen counts, answers, first-try %, mistakes by type, each open weak spot with its clean days (e.g. 1/3), what's due next, and the latest CEFR check and dose score. The English report covers only English.
