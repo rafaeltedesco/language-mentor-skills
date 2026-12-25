@@ -41,6 +41,8 @@ If there are no progress files yet, ask one thing at a time: current level, nati
 - Use the word goal, daily pace and milestones the learner chose.
 - Daily flow in the page: review older words, then 4 rounds of 5 new words with heavy repetition, then an optional drill. Surprise recall challenges appear inside rounds; mastered words return after 7, 14, 30, 60 and 120 days.
 - Focus: only the daily words, progress and any rewards the learner asked for.
+- **Review all seen words:** always available, even after the daily goal. It saves its place after every answer, offers Resume (with how many are left) or Start over after leaving mid-run, and can be run again once finished.
+- **Awards:** prizes for consistency (days in a row), persistence (missed words recovered), effort (correct typed answers), memory (recall after 2+ days) and finishing full reviews. Count them from saved history, show progress toward each locked one, celebrate new ones, and never take an earned one away.
 - A visual reward journey (for example a creature that grows with mastered words) is welcome if the learner likes it: keep every step covered and visible.
 - Celebrate accomplishments with short animations and respect reduced-motion settings.
 - The journal's Mastered means typed from memory on 3 different days with no miss since. It is separate from the class levels below.
