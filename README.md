@@ -4,7 +4,7 @@ Chat-based language mentor skills for Claude. Classes happen in the chat with Cl
 
 | Skill | Purpose |
 |---|---|
-| `japanese-mentor` | Japanese classes, conversation first, with short JLPT doses and optional audio drills |
+| `japanese-mentor` | Japanese classes, conversation first, with short JLPT doses, optional audio drills, and spaced practice for kana and kanji in a journal page |
 | `english-mentor` | English classes, with CEFR level tracking |
 
 ## Install
