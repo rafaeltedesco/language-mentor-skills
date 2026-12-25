@@ -7,9 +7,17 @@ Chat-based language mentor skills for Claude. Classes happen in the chat with Cl
 | `japanese-mentor` | Japanese classes, conversation first, with short JLPT doses, optional audio drills, and spaced practice for kana and kanji in a journal page |
 | `english-mentor` | English classes, with CEFR level tracking |
 
+The same mentoring method, applied to engineering:
+
+| Skill | Purpose |
+|---|---|
+| `electronics-mentor` | Electronics, Arduino and robotics projects: simulate first, then build on the real board |
+| `system-design-mentor` | Architecture, data modeling and trade-offs through cases, without over-engineering |
+| `engineering-mentor` | Skills for forward deployed, product and AI engineers: client discovery, AI evaluation, decisions, interviews and meetings |
+
 ## Install
 
-Zip a skill folder (`zip -r japanese-mentor.zip japanese-mentor`) and upload it in Claude's skill settings. Then say "start Japanese class" or "start English class". Memory needs to be on so progress is kept.
+Zip a skill folder (`zip -r japanese-mentor.zip japanese-mentor`) and upload it in Claude's skill settings. Then say "start Japanese class", "start English class", "start electronics lesson", "start system design" or "start my engineering session". Memory needs to be on so progress is kept.
 
 Optional: Suno for reward songs, and Python, ffmpeg and network access for the Japanese audio drills (see `japanese-mentor/scripts/jp_audio.py`).
 
