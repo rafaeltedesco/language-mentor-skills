@@ -56,6 +56,7 @@ Kana and kanji need repetition like vocabulary; asking about them once in class 
 - Presentation: a large character tile beside its picture, the sound, and a one-line memory hint. A chart per script colors each character as new, seen or mastered; tapping one shows its card and plays it.
 - Writing practice: the learner draws up to 5 characters on a pad, first tracing with stroke order, then from memory, with each stroke checked for shape, order and direction. A miss comes back until drawn cleanly, then on later days; writing mastery means drawn from memory on 3 different days with no miss since. It is tracked apart (documents with `draw` in `progress`) and does not count toward typed Mastered. Stroke data such as KanjiVG (CC BY-SA 3.0) needs attribution.
 - Kana and kanji counts stay separate from the word goal and the daily song.
+- Multiple choice must be hard: 4 options, all with the same shape as the answer (a single character never competes with a combination), preferring look-alikes (ぬ/め, シ/ツ), sound-alikes, voiced pairs and items from the current round. The same applies to word exercises and to choices offered in class.
 - In the database they are documents in `progress` with `script` (`h`, `k`, `j`), `kid` and `ch`, and no `word` field.
 
 ## Class flow (about 20 minutes)
