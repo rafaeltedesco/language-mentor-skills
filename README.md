@@ -1,12 +1,16 @@
-# language-mentor-skills (private)
+# language-mentor-skills
 
-Chat-based language mentor skills. Classes happen in the chat with Claude as mentor: cold recall, a few new items, conversation, fluency, a short story, and progress saved in memory.
+Chat-based language mentor skills for Claude. Classes happen in the chat with Claude as mentor: cold recall, a few new items, conversation, fluency, a short story, and progress saved in memory. Your level, goals and interests are asked at the first class.
 
 | Skill | Purpose |
 |---|---|
-| `japanese-mentor` | Japanese classes, conversation first, with short JLPT doses |
+| `japanese-mentor` | Japanese classes, conversation first, with short JLPT doses and optional audio drills |
 | `english-mentor` | English classes, with CEFR level tracking |
 
-These replace the game/journal-based `*-lesson-with-song` skills, which stay public in [language-song-skills](https://github.com/rafaeltedesco/language-song-skills) for contributions.
+## Install
 
-Each skill is a folder with a `SKILL.md`. Personal progress lives in the learner's memory, not in this repo.
+Zip a skill folder (`zip -r japanese-mentor.zip japanese-mentor`) and upload it in Claude's skill settings. Then say "start Japanese class" or "start English class". Memory needs to be on so progress is kept.
+
+Optional: Suno for reward songs, and Python, ffmpeg and network access for the Japanese audio drills (see `japanese-mentor/scripts/jp_audio.py`).
+
+These are the successors of the `*-lesson-with-song` skills in [language-song-skills](https://github.com/rafaeltedesco/language-song-skills). Contributions are welcome.
