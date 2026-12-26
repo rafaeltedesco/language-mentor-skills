@@ -22,7 +22,7 @@ Meetings, emails and chat messages, status updates, presentations, negotiation, 
 - **Awards:** consistency (days in a row), persistence (missed words recovered), effort (correct typed answers), memory (recall after 2+ days) and finished full reviews. Show progress toward locked ones; never take an earned one away.
 - A visual reward journey that grows with mastered words is welcome if the learner likes it. When rewards feel far apart, add nearer milestones before redrawing or adding creature stages.
 - **Frequent milestones:** show one "Next milestone" line and bar close enough to reach in a few days of practice (for example every 25 mastered words or expressions), with a small celebration at each. Progress bars count mastered items only, so a bar is never full before its target.
-- **Card quality:** each meaning is a clear prompt that points to exactly one word; tell near-synonyms apart. Fix wording without changing the word keys, so saved progress still loads.
+- **Card quality:** each meaning is a clear prompt that points to exactly one word; tell near-synonyms apart. Fix wording without changing the word keys, so saved progress still loads. **Pictures must read at a glance** on a phone: when an emoji is small or vague (a scene or idea such as sky, weather or a place), draw a custom picture where the thing named fills most of it.
 - At class start, read the journal database (collection `progress`, via db_list). Practised words are candidates for conversation; missed and `weak` words go into cold recall. Journal practice alone gives L3 at most; L4-L5 need the learner's own sentences in chat.
 - A new word list from the learner goes into the journal's daily sets rather than being taught all in class.
 
