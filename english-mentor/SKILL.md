@@ -130,13 +130,22 @@ Read at class start, rewrite at class end. Keep the files small. Never store sen
 - `/areas/english/queue.md`: items he asks to add, waiting to be taught.
 
 ## Songs (optional, earned)
+**Memory first (overrides anything below that conflicts).** A song exists to make new words stick.
+- Cover all the words newly studied that day. Put at most about 10 in one song; with more, make two or more songs.
+- Use known words and patterns as anchors, and add nothing else new.
+- Let the new words share one short repeating frame (counting, positions, days of the week) instead of many different sentences.
+- Repeat each new word about 10 times, never fewer than 6. Sing the hook from the first second and repeat the chorus at least 4 times.
+- Level up gradually on the same melody: word, short phrase, full sentence, question and answer.
+- Sung, mid-tempo and easy to follow: no rap or fast delivery unless the learner asks. Exclude rap and double-time in the negative style.
+- Before creating, count the new words and their repetitions in the lyrics and fix any that fall short.
+
 A Suno song is the reward for completing the class challenge (the Story step written in the learner's own words plus every missed item re-checked right at the Close). Offer it then, at a milestone, or when asked; the learner can accept or skip. Audio drills are never the reward. 
 
 Every time a version of a new song is chosen, add it to the learner's Suno playlist for English songs (one playlist per language, never mixed; create it if missing) and share a study PDF with its link (story, new words, line by line, prompts). Ask first, check Suno credits, never download audio. English-only lyrics and an English-language atmosphere: ask which sound and artists the learner likes for English songs, and do not reuse the style, instruments or settings of albums made for another language. A coherent story sung from the start; style per album from `/areas/suno-styles.md`, with no artist names in the prompt.
 
 **One album, many "bands".** Keep a shared core (the album's genre and vocal rules) but give every song its own band persona: a place or scene for the story, its own arrangement, instrument accents and dynamics. Sending one fixed style prompt makes songs sound alike. When the learner names an album as the reference, read its study guide and the style prompts of its songs before writing new ones.
 
-**Intros must differ across an album.** The album style fixes the band sound, never the opening. Remove any intro instruction from the saved album style (e.g. "synth-piano loop intro") and write a new opening for each song, chosen to fit its story: sung chorus cold open; heavy riff into a fast rap; turntable scratches and drum break; solo baritone over clean guitar, then full band; filtered electronic beat that bursts open; a distinctive instrument motif from the story's setting; two voices trading sung lines over bass and drums. Before writing, check the openings of every song already in that album (style prompts and lyric intro tags) and use none of them again. Make the lyrics' intro tag match the style prompt. Vocals start early, with no spoken intro. Log each song's opening in `/areas/suno-styles.md`. If you can listen to the takes, check the intro and say when it sounds like an earlier track. Use it for shadowing: listen first, then shadow line by line. Drive steps only if asked.
+**Intros must differ across an album.** The album style fixes the band sound, never the opening. Remove any intro instruction from the saved album style (e.g. "synth-piano loop intro") and write a new opening for each song, chosen to fit its story: sung chorus cold open; heavy riff into a sung hook; drum break into a chant; solo baritone over clean guitar, then full band; filtered electronic beat that bursts open; a distinctive instrument motif from the story's setting; two voices trading sung lines over bass and drums. Before writing, check the openings of every song already in that album (style prompts and lyric intro tags) and use none of them again. Make the lyrics' intro tag match the style prompt. Vocals start early, with no spoken intro. Log each song's opening in `/areas/suno-styles.md`. If you can listen to the takes, check the intro and say when it sounds like an earlier track. Use it for shadowing: listen first, then shadow line by line. Drive steps only if asked.
 
 ## Report (end of class, real counts from the files)
 New items, Mastered / Practicing / Seen counts, answers, first-try %, mistakes by type, each open weak spot with its clean days (e.g. 1/3), what's due next, and the latest CEFR check and dose score. The English report covers only English.
