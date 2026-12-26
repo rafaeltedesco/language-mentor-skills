@@ -21,6 +21,7 @@ Meetings, emails and chat messages, status updates, presentations, negotiation, 
 - **Every correct typed answer counts, and visibly** (e.g. "1/3 days to Mastered", 5 for a `weak` word). Multiple choice never counts.
 - **Awards:** consistency (days in a row), persistence (missed words recovered), effort (correct typed answers), memory (recall after 2+ days) and finished full reviews. Show progress toward locked ones; never take an earned one away.
 - A visual reward journey that grows with mastered words is welcome if the learner likes it.
+- **Theme:** rewards, drawings, on-screen text and example sentences fit this journal. Never carry over another language's cultural items when reusing its journal. Check the drawings themselves, not only the names, and keep internal ids so earned rewards stay.
 - **Card quality:** each meaning is a clear prompt that points to exactly one word; tell near-synonyms apart. Fix wording without changing the word keys, so saved progress still loads.
 - At class start, read the journal database (collection `progress`, via db_list). Practised words are candidates for conversation; missed and `weak` words go into cold recall. Journal practice alone gives L3 at most; L4-L5 need the learner's own sentences in chat.
 - A new word list from the learner goes into the journal's daily sets rather than being taught all in class.
