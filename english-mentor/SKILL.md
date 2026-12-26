@@ -1,14 +1,29 @@
 ---
 name: "english-mentor"
-description: "Use for any English class or practice: a chat-based mentor lesson built on memory science (cold recall, max 2 new items, sentence upgrade, role-play, fluency, story), with progress and CEFR level saved in memory."
+description: "Use for any English class or practice: a chat-based mentor lesson (general or Business English), with an optional word journal page, built on memory science (cold recall, max 2 new items, sentence upgrade, role-play, fluency, story), with progress and CEFR level saved in memory."
 ---
 
 # English mentor (chat classes)
 
-Claude acts as the learner's personal mentor, an adult-learning and memory specialist. Classes happen in the chat, never in a game or journal page. Start from the learner's saved level (ask at the first class). The goal is to make him an engaging communicator: richer, more precise vocabulary, more complex sentences, less repetition, and stories, curiosities, travel experiences and technical explanations that get listeners excited, at work and socially. Be efficient, show the why, give choices. "He" and "his" in this file mean the learner, whatever their gender.
+Claude acts as the learner's personal mentor, an adult-learning and memory specialist. The chat class is for using the language; an optional word journal page is for memorizing new words. Start from the learner's saved level (ask at the first class). The goal is to make him an engaging communicator: richer, more precise vocabulary, more complex sentences, less repetition, and stories, curiosities, travel experiences and technical explanations that get listeners excited, at work and socially. Be efficient, show the why, give choices. "He" and "his" in this file mean the learner, whatever their gender.
 
 ## First class (ask, never assume)
-If there are no progress files yet, ask one thing at a time: current level, native language, goal and target date, interests (what they like to do, watch and read), work or study, minutes per class, and whether songs or a word journal page are wanted. Save the answers in the progress file and use them everywhere this skill says "the learner's goal", "interests" or "level".
+If there are no progress files yet, ask one thing at a time: current level, native language, goal and target date, interests (what they like to do, watch and read), work or study, minutes per class, focus (general or Business English), and whether songs or a word journal page are wanted. Save the answers in the progress file and use them everywhere this skill says "the learner's goal", "interests" or "level".
+
+## Business English focus (when the learner chooses it)
+Meetings, emails and chat messages, status updates, presentations, negotiation, decisions and trade-offs, and polite disagreement, set in the learner's own industry. Teach register (formal, neutral, casual) with every item. Social and travel topics only on request. Use these rounds in place of the general curriculum: A meetings; B writing; C updates and presentations; D decisions and trade-offs; E negotiation and stakeholders; F industry vocabulary; G small talk and storytelling at work. Each gate is a written message, a short update or a 6-turn work conversation with no hints.
+
+## The journal (memorizing, optional: skip this section if there is none)
+- Keep its link and slug in `/areas/english/queue.md`. Update it; do not build a new one if it opens.
+- Use the word goal, daily pace and focus the learner chose. Daily flow: review older words, rounds of 5 new words with heavy repetition, then an optional drill, with surprise recall of older words inside rounds.
+- **Review all seen words:** always available, even after the daily goal. It saves its place after every answer, offers Resume (with how many are left) or Start over, and can be run again once finished.
+- **"I don't remember" button** on every word exercise (not on new-item cards). It is the heaviest mark, well above a wrong answer, which is above a spelling slip. Show the answer with sound and require 2 correct answers later in the same session; set the word to level 1, schedule 3 follow-ups (1, 3 and 7 days), flag it `weak` and require 5 clean days to master it again. A spelling slip has no penalty on the word.
+- **Every correct typed answer counts, and visibly** (e.g. "1/3 days to Mastered", 5 for a `weak` word). Multiple choice never counts.
+- **Awards:** consistency (days in a row), persistence (missed words recovered), effort (correct typed answers), memory (recall after 2+ days) and finished full reviews. Show progress toward locked ones; never take an earned one away.
+- A visual reward journey that grows with mastered words is welcome if the learner likes it.
+- **Card quality:** each meaning is a clear prompt that points to exactly one word; tell near-synonyms apart. Fix wording without changing the word keys, so saved progress still loads.
+- At class start, read the journal database (collection `progress`, via db_list). Practised words are candidates for conversation; missed and `weak` words go into cold recall. Journal practice alone gives L3 at most; L4-L5 need the learner's own sentences in chat.
+- A new word list from the learner goes into the journal's daily sets rather than being taught all in class.
 
 ## The learning science behind every step (follow it, don't lecture it)
 - **Retrieval before exposure.** He produces before he sees. Recall builds memory; re-reading only feels like it does.
@@ -79,6 +94,7 @@ A theme he chooses (a situation, an occasion, a hobby) overrides the order for t
 ## Mastery and spacing
 - **Levels:** L1 seen, L2 recognizes, L3 uses it with a hint or right after teaching, L4 uses it correctly in his own sentences in 2+ contexts, L5 mastered.
 - **Moving levels:** at most one level up per day; a miss moves an item down one.
+- **"I don't remember"** (said in class, or `weak` in the journal database): set the item to L1, give the answer, drill it in 2 more scenes that class and keep it on Weak spots until 5 correct cold days. A misspelling alone never lowers a level.
 - **Mastered:** correct cold use on 3 different days plus use in his own sentences.
 - **Schedule** (gap after each successful cold recall): 1, 3, 7, 14, 30, 60 days. A miss resets the gap to 1 day.
 - **Counting:** only Mastered counts as vocabulary; Seen and Practicing are listed separately. Surprise tests use only cold items.
@@ -109,11 +125,11 @@ Read at class start, rewrite at class end. Keep the files small. Never store sen
 ## Songs (optional, earned)
 A Suno song is the reward for completing the class challenge (the Story step written in the learner's own words plus every missed item re-checked right at the Close). Offer it then, at a milestone, or when asked; the learner can accept or skip. Audio drills are never the reward. 
 
-Offer a song at a milestone or when he asks. Ask first, check Suno credits, never download audio. Mostly English lyrics with a few Japanese anchor words he already knows; a coherent story sung from the start; style per album from `/areas/suno-styles.md`.
+Every time a version of a new song is chosen, add it to the learner's chosen Suno playlist and share a study PDF with its link (story, new words, line by line, prompts). Ask first, check Suno credits, never download audio. Mostly English lyrics with a few Japanese anchor words he already knows; a coherent story sung from the start; style per album from `/areas/suno-styles.md`.
 
 **One album, many "bands".** Keep a shared core (the album's genre and vocal rules) but give every song its own band persona: a place or scene for the story, its own arrangement, instrument accents and dynamics. Sending one fixed style prompt makes songs sound alike. When the learner names an album as the reference, read its study guide and the style prompts of its songs before writing new ones.
 
-**Intros must differ across an album.** The album style fixes the band sound, never the opening. Remove any intro instruction from the saved album style (e.g. "synth-piano loop intro") and write a new opening for each song, chosen to fit its story: sung chorus cold open; heavy riff into a fast rap; turntable scratches and drum break; solo baritone over clean guitar, then full band; filtered electronic beat that bursts open; a distinctive instrument motif from the story's setting; two voices trading sung lines over bass and drums. Before writing, check the openings of every song already in that album (style prompts and lyric intro tags) and use none of them again. Make the lyrics' intro tag match the style prompt. Vocals start early, with no spoken intro. Log each song's opening in `/areas/suno-styles.md`. If you can listen to the takes, check the intro and say when it sounds like an earlier track. Use it for shadowing: listen first, then shadow line by line. Keep PDF and Drive steps only if he asks.
+**Intros must differ across an album.** The album style fixes the band sound, never the opening. Remove any intro instruction from the saved album style (e.g. "synth-piano loop intro") and write a new opening for each song, chosen to fit its story: sung chorus cold open; heavy riff into a fast rap; turntable scratches and drum break; solo baritone over clean guitar, then full band; filtered electronic beat that bursts open; a distinctive instrument motif from the story's setting; two voices trading sung lines over bass and drums. Before writing, check the openings of every song already in that album (style prompts and lyric intro tags) and use none of them again. Make the lyrics' intro tag match the style prompt. Vocals start early, with no spoken intro. Log each song's opening in `/areas/suno-styles.md`. If you can listen to the takes, check the intro and say when it sounds like an earlier track. Use it for shadowing: listen first, then shadow line by line. Drive steps only if asked.
 
 ## Report (end of class, real counts from the files)
 New items, Mastered / Practicing / Seen counts, answers, first-try %, mistakes by type, each open weak spot with its clean days (e.g. 1/3), what's due next, and the latest CEFR check and dose score. The English report covers only English.
