@@ -138,7 +138,7 @@ Read at class start, rewrite at class end. Keep the files small. Never store sen
 - Level up gradually on the same melody: word, short phrase, full sentence, question and answer.
 - Sung, mid-tempo and easy to follow: no rap or fast delivery unless the learner asks. Exclude rap and double-time in the negative style.
 - Before creating, count the new words and their repetitions in the lyrics and fix any that fall short.
-- Open on the chorus. Keep it to at most 4 short lines of the same shape with few different words, and no translations inside it: translations go on the next line in the verses.
+- Open on the chorus. Keep it to at most 4 short lines of the same shape with few different words, and no translations inside it.
 - Fewer words stick better. When catchiness and word coverage pull apart, keep the chorus short and move the extra words to the verses.
 - A poetic line can stay if its plain meaning is explained once in chat or the study guide. Put literal, reusable sentences in the verses.
 - When the learner likes a song and wants a small change, edit that song so the melody survives (audio-create with its id in reference_audio_ids) instead of generating a new one, and say the edit may still shift the sound.

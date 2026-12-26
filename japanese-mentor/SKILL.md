@@ -173,7 +173,8 @@ The journal page database holds journal practice results only; the memory files 
 - Level up gradually on the same melody: word, short phrase, full sentence, question and answer.
 - Sung, mid-tempo and easy to follow: no rap or fast delivery unless the learner asks. Exclude rap and double-time in the negative style.
 - Before creating, count the new words and their repetitions in the lyrics and fix any that fall short.
-- Open on the chorus. Keep it to at most 4 short lines of the same shape with few different words, and no translations inside it: translations go on the next line in the verses.
+- Open on the chorus. Keep it to at most 4 short lines of the same shape with few different words, and no translations inside it.
+- Do not translate every line. Use English only where it matters and fits the song (a hook, an emotional line, a new word that needs anchoring), set on the line after the phrase it explains; full meanings go in the study guide. Follow the learner's reference album for how much.
 - Fewer words stick better. When catchiness and word coverage pull apart, keep the chorus short and move the extra words to the verses.
 - A poetic line can stay if its plain meaning is explained once in chat or the study guide. Put literal, reusable sentences in the verses.
 - When the learner likes a song and wants a small change, edit that song so the melody survives (audio-create with its id in reference_audio_ids) instead of generating a new one, and say the edit may still shift the sound.
