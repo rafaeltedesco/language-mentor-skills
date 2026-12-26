@@ -43,6 +43,8 @@ If there are no progress files yet, ask one thing at a time: current level, nati
 - Focus: only the daily words, progress and any rewards the learner asked for.
 - **Review all seen words:** always available, even after the daily goal. It saves its place after every answer, offers Resume (with how many are left) or Start over after leaving mid-run, and can be run again once finished.
 - **Awards:** prizes for consistency (days in a row), persistence (missed words recovered), effort (correct typed answers), memory (recall after 2+ days) and finishing full reviews. Count them from saved history, show progress toward each locked one, celebrate new ones, and never take an earned one away.
+- **Defense potion (if the learner wants game items):** coins are earned by finishing rounds (a bonus for no misses) and buy one-use potions in a small shop. When a wrong answer is about to remove a Mastered word or character, ask "use a potion or let it go?". Using it plays an animation, spends one and keeps Mastered. The item still comes back in that round, and a second miss there cannot be saved. "I don't remember" never offers it.
+- **A word lost by mistake:** when the learner asks to recover one, restore its Mastered record in the journal database and keep the rest of the history.
 - A visual reward journey (for example a creature that grows with mastered words) is welcome if the learner likes it: keep every step covered and visible.
 - Celebrate accomplishments with short animations and respect reduced-motion settings.
 - The journal's Mastered means typed from memory on 3 different days with no miss since. It is separate from the class levels below.
