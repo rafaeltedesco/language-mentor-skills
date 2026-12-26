@@ -48,6 +48,13 @@ Meetings, emails and chat messages, status updates, presentations, negotiation, 
 - Mobile: replies of 6-8 sentences, the exercise at the end.
 - Use his real life and interests. Ask first whether he wants a topic (e.g. work), since he may not be in the mood.
 
+## Daily rhythm: journal by day, conversation at night (when there is a journal)
+- Suggested routine: memorize new words in the journal during the day; at night the chat class turns them into conversation.
+- **Cold recall uses items last seen before today**, in class or journal (check the journal dates). A word seen hours ago feels learned but is not proven.
+- **Today's journal words go into the talk and the story.** Using them counts as practice, not as a cold-recall day toward mastery or weak-spot graduation.
+- **Watch the load:** if journal misses or `weak` words pile up, suggest fewer new words a day for a while.
+- If he skipped the journal that day, run the class anyway.
+
 ## Class flow (about 20 minutes)
 0. **Open.** Read the progress files. Give a one-line plan. Offer 2-3 topic choices inside the current round (each round is a stage with its own gate).
 1. **Cold recall (4 items, ~5 min).** Open weak spots first (see Weak spots), then due items, weakest first, interleaved, plus one old item as a surprise. Each is a situation that makes him produce the item, with no hints. Log first-try results. On a miss: prompt, retry, reveal, then add it to the re-check list.

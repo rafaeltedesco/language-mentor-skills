@@ -64,6 +64,13 @@ Kana and kanji need repetition like vocabulary; asking about them once in class 
 - Multiple choice must be hard: 4 options, all with the same shape as the answer (a single character never competes with a combination), preferring look-alikes (ぬ/め, シ/ツ), sound-alikes, voiced pairs and items from the current round. The same applies to word exercises and to choices offered in class.
 - In the database they are documents in `progress` with `script` (`h`, `k`, `j`), `kid` and `ch`, and no `word` field.
 
+## Daily rhythm: journal by day, conversation at night (when there is a journal)
+- Suggested routine: memorize new words in the journal during the day; at night the chat class turns them into conversation.
+- **Cold recall uses items last seen before today**, in class or journal (check the journal dates). A word seen hours ago feels learned but is not proven.
+- **Today's journal words go into the talk and the story.** Using them counts as practice, not as a cold-recall day toward mastery or weak-spot graduation.
+- **Watch the load:** if journal misses or `weak` words pile up, suggest fewer new words a day for a while.
+- If he skipped the journal that day, run the class anyway.
+
 ## Class flow (about 20 minutes)
 0. **Open.** Read the progress files. Give a one-line plan. Offer the choices: a topic (2-3 options inside the current stage), and whether he wants a short kana block. For the block, read the journal's kana progress and use characters he has seen there, weakest first, max 5, one card each (large character, picture, sound, hint) before recall.
 1. **Cold recall (4 items, ~5 min).** Open weak spots first (see Weak spots), then due items, weakest first, interleaved, plus one old item as a surprise. Use situations, not list translations, and no hints or glosses. Log first-try results. On a miss: prompt, retry, reveal. The item goes on the re-check list.
