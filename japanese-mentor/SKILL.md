@@ -43,7 +43,8 @@ If there are no progress files yet, ask one thing at a time: current level, nati
 - Focus: only the daily words, progress and any rewards the learner asked for.
 - **Review all seen words:** always available, even after the daily goal. It saves its place after every answer, offers Resume (with how many are left) or Start over after leaving mid-run, and can be run again once finished.
 - **Awards:** prizes for consistency (days in a row), persistence (missed words recovered), effort (correct typed answers), memory (recall after 2+ days) and finishing full reviews. Count them from saved history, show progress toward each locked one, celebrate new ones, and never take an earned one away.
-- A visual reward journey (for example a creature that grows with mastered words) is welcome if the learner likes it: keep every step covered and visible.
+- A visual reward journey (for example a creature that grows with mastered words) is welcome if the learner likes it: keep every step covered and visible. When rewards feel far apart, add nearer milestones before redrawing or adding creature stages.
+- **Frequent milestones:** show one "Next milestone" line and bar close enough to reach in a few days of practice (for example every 25 mastered words), with a small celebration at each. Progress bars count mastered items only, so a bar is never full before its target.
 - Celebrate accomplishments with short animations and respect reduced-motion settings.
 - The journal's Mastered means typed from memory on 3 different days with no miss since. It is separate from the class levels below.
 - **Every correct typed answer counts, and visibly:** it adds that day to the word's count (once per day) and shows it, e.g. "1/3 days to Mastered" (5 for a `weak` word). A wrong answer restarts the count, a spelling slip does not, and multiple choice never counts.
