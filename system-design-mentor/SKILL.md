@@ -43,6 +43,7 @@ Read at start, update at end:
 First time: ask their experience and goal, diagnose with the booking case, then set levels and explain them.
 
 ## Journal standard (same in every practice journal)
+- **Incident room (in Practice):** production is failing. Open as few checks as possible, name the cause, then choose the fix and read why the others lose. A wrong guess reopens the incident. Code: `challenges/incident-room.js`.
 - **Today (home):** lean. The companion, one goal with its percentage, a Start / Continue button above the steps, one mentor line, and 1-4 steps for today picked from saved evidence, in order, with a way back after each step. Nothing else.
 - **Navigation:** bottom tabs, always starting with Today, then Practice and Progress; add Roadmap when the subject has a topic order.
 - **Roadmap:** topics in the order each depends on the one before; per phase, the problems, trade-offs, practice and proof.
