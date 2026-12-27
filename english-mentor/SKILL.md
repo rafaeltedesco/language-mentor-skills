@@ -16,8 +16,8 @@ Meetings, emails and chat messages, status updates, presentations, negotiation, 
 ## The journal (memorizing, optional: skip this section if there is none)
 - Keep its link and slug in `/areas/english/queue.md`. Update it; do not build a new one if it opens.
 - Use the word goal, daily pace and focus the learner chose. Daily flow: review older words, rounds of 5 new words with heavy repetition, then an optional drill, with surprise recall of older words inside rounds.
-- **Home:** progress and the character stay at the top, followed by picture cards that each open one area: Daily practice, Review, For fun and Extra.
-- **Guided daily path (mandatory):** review older words, then each new-word round, then read aloud. Later steps stay locked, one "Do this now" button leads to the current step, and every finished step names the next one. For fun and Extra are bonus and freely chosen.
+- **Home (standard layout):** three tabs. Today: the character, the goal with its percentage, a Start/Continue button above the steps, one mentor line and today's steps in order. Practice: picture cards for the existing areas (Review, challenges, For fun, Extra). Progress: word counts, stages and history. Keep the home lean.
+- **Guided daily path (mandatory):** review older words, then each new-word round, then read aloud. Later steps stay locked, one Start/Continue button leads to the current step, and every finished step names the next one. For fun and Extra are bonus and freely chosen.
 - **Review card:** "Review all seen words" and "Practise weak words" are always available.
 - **Read aloud:** a short new text each day, shown in a single box, focused on work situations, to build speaking.
 - **Bonus areas (if the learner wants them):** a prepositions drill (to, on, in and others in real conversations), sentence building, persuasion practice, daily stories to read and songs.
@@ -193,7 +193,8 @@ Every time a version of a new song is chosen, add it to the learner's Suno playl
 New items, Mastered / Practicing / Seen counts, answers, first-try %, mistakes by type, each open weak spot with its clean days (e.g. 1/3), what's due next, and the latest CEFR check and dose score. The English report covers only English.
 
 ## Journal standard (same in every practice journal)
-- **Today (home):** lean. The companion, one goal with its percentage, one mentor line, and 1-4 steps for today picked from saved evidence, in order, with Start / Continue and a way back after each step. Nothing else.
+- **Today (home):** lean. The companion, one goal with its percentage, a Start / Continue button above the steps, one mentor line, and 1-4 steps for today picked from saved evidence, in order, with a way back after each step. Nothing else.
+- **Navigation:** bottom tabs, always starting with Today, then Practice and Progress; add Roadmap when the subject has a topic order.
 - **Roadmap:** topics in the order each depends on the one before; per phase, the problems, trade-offs, practice and proof.
 - **Practice:** labs, challenges and free exploration. **Progress:** companion stages, skills and history. Extra modes (such as interviews) get one tab.
 - **Learn before apply:** explain the concept, review it with spaced repetition, then use it in a lab. No trial and error without the why.
