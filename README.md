@@ -14,6 +14,7 @@ The same mentoring method, applied to engineering:
 |---|---|
 | `electronics-mentor` | Electronics, Arduino and robotics projects: simulate first, then build on the real board, with diagrams for each new idea |
 | `system-design-mentor` | Architecture, data modeling and trade-offs through cases, without over-engineering |
+| `pitch-mentor` | Selling a technical solution: fast reading, concise explanations, objections and presentations, with a Pitch Journal page |
 | `engineering-mentor` | Skills for forward deployed, product and AI engineers: client discovery, AI evaluation, decisions, interviews and meetings |
 
 ## Install
