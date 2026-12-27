@@ -12,3 +12,6 @@
 
 - **Shop (same everywhere):** characters with evolutions (30 coins), pets (15), scenes (20) and a defense potion (5). Anything can be sold back for half the price; selling the item in use goes back to the default. A potion saves progress once when a wrong answer would set it back.
 - In `shop.js`, `spend` receives a negative number on a sale.
+
+## Learn the song (language journals)
+`learn-song.js` adds the song study section. Call `LearnSong.init` with a storage prefix, the Suno playlist name, a test for which lyric lines to study, and the prompt that asks for line meanings. The page needs the `db`, `sample` and `mcp` capabilities (Suno `playlists-list`, `playlists-list-clips`, `audio-retrieve`).
