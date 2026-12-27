@@ -39,8 +39,13 @@ If there are no progress files yet, ask one thing at a time: current level, nati
 ## The journal (memorizing, optional: skip this section if there is none)
 - The current journal link and slug are in `/areas/japanese/queue.md`. Do not build a new one if it opens; update it.
 - Use the word goal, daily pace and milestones the learner chose.
-- Daily flow in the page: review older words, then 4 rounds of 5 new words with heavy repetition, then an optional drill. Surprise recall challenges appear inside rounds; mastered words return after 7, 14, 30, 60 and 120 days.
-- Focus: only the daily words, progress and any rewards the learner asked for.
+- Daily flow in the page: review older words, then 3 rounds of 5 new words with heavy repetition, then an optional drill. Surprise recall challenges appear inside rounds; mastered words return after 7, 14, 30, 60 and 120 days.
+- **Home:** progress and the character stay at the top, followed by picture cards that each open one area: Daily practice, Review, For fun and Extra.
+- **Guided daily path (mandatory):** review older words, then each new-word round, then read aloud. Later steps stay locked, one "Do this now" button leads to the current step, and every finished step names the next one. For fun and Extra are bonus and freely chosen.
+- **Review card:** "Review all seen words" and "Practise weak words" are always available.
+- **Read aloud:** a short new text each day, shown in a single box, about the learner or their daily routine, to build speaking.
+- **Bonus areas (if the learner wants them):** phrases tied to shows they watch (one card at a time), daily stories to read, sentence building and songs.
+- Focus: the daily path, progress and only the extras and rewards the learner asked for.
 - **Review all seen words:** always available, even after the daily goal. It saves its place after every answer, offers Resume (with how many are left) or Start over after leaving mid-run, and can be run again once finished.
 - **Awards:** prizes for consistency (days in a row), persistence (missed words recovered), effort (correct typed answers), memory (recall after 2+ days) and finishing full reviews. Count them from saved history, show progress toward each locked one, celebrate new ones, and never take an earned one away.
 - **Defense potion (if the learner wants game items):** coins are earned by finishing rounds (a bonus for no misses) and buy one-use potions in a small shop. When a wrong answer is about to remove a Mastered word or character, ask "use a potion or let it go?". Using it plays an animation, spends one and keeps Mastered. The item still comes back in that round, and a second miss there cannot be saved. "I don't remember" never offers it.

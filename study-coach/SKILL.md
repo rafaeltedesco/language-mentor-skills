@@ -19,7 +19,7 @@ Ask one thing at a time: which activities (word journals, chat classes), daily t
 6. Update `/areas/study-coach.md`.
 
 ## What counts as done
-- **Journal:** today's review and new-word rounds. A review with no due words counts as done. Extra rounds are a bonus.
+- **Journal:** every mandatory step of the daily path: review, new-word rounds and read aloud (`aloudDays` in the journal's `meta/stats` includes today). A review with no due words counts as done. Extra rounds and bonus areas never count. Name the exact step left.
 - **Class:** a log line dated today and the role play passed.
 - If the journal database cannot be read, ask and say you could not verify it.
 

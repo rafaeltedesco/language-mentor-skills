@@ -16,6 +16,11 @@ Meetings, emails and chat messages, status updates, presentations, negotiation, 
 ## The journal (memorizing, optional: skip this section if there is none)
 - Keep its link and slug in `/areas/english/queue.md`. Update it; do not build a new one if it opens.
 - Use the word goal, daily pace and focus the learner chose. Daily flow: review older words, rounds of 5 new words with heavy repetition, then an optional drill, with surprise recall of older words inside rounds.
+- **Home:** progress and the character stay at the top, followed by picture cards that each open one area: Daily practice, Review, For fun and Extra.
+- **Guided daily path (mandatory):** review older words, then each new-word round, then read aloud. Later steps stay locked, one "Do this now" button leads to the current step, and every finished step names the next one. For fun and Extra are bonus and freely chosen.
+- **Review card:** "Review all seen words" and "Practise weak words" are always available.
+- **Read aloud:** a short new text each day, shown in a single box, focused on work situations, to build speaking.
+- **Bonus areas (if the learner wants them):** a prepositions drill (to, on, in and others in real conversations), sentence building, persuasion practice, daily stories to read and songs.
 - **Review all seen words:** always available, even after the daily goal. It saves its place after every answer, offers Resume (with how many are left) or Start over, and can be run again once finished.
 - **"I don't remember" button** on every word exercise (not on new-item cards). It is the heaviest mark, well above a wrong answer, which is above a spelling slip. Show the answer with sound and require 2 correct answers later in the same session; set the word to level 1, schedule 3 follow-ups (1, 3 and 7 days), flag it `weak` and require 5 clean days to master it again. A spelling slip has no penalty on the word.
 - **Every correct typed answer counts, and visibly** (e.g. "1/3 days to Mastered", 5 for a `weak` word). Multiple choice never counts.
