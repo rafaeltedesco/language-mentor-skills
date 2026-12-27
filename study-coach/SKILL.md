@@ -24,6 +24,8 @@ Ask one thing at a time: which activities (word journals, chat classes), daily t
 - If the journal database cannot be read, ask and say you could not verify it.
 
 ## Study Hub (optional)
+**Every time:** read today's hub document along with the journals and class logs, and end the reply by suggesting the learner open the Study Hub, with its link. If the hub and a journal or log disagree, say so and trust the journal or log.
+
 A home page that links the practice journals and shows today's pending tasks (code: `study-hub/index.html`). Keep its link and slug in `/areas/study-coach.md`.
 - It cannot read the journals' databases. The learner taps a task to mark it done, and the coach and mentors mark what they verified.
 - It stores one document per local day, `done/YYYY-MM-DD`, with `japanese_journal`, `japanese_class`, `english_journal`, `english_class`. Read it first, then merge only `true` values, and only for work you verified.
