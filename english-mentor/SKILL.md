@@ -20,6 +20,7 @@ Meetings, emails and chat messages, status updates, presentations, negotiation, 
 - **Guided daily path (mandatory):** review older words, then each new-word round, then build sentences, then read aloud. Later steps stay locked, one Start/Continue button leads to the current step, and every finished step names the next one. For fun and Extra are bonus and freely chosen.
 - **Review card:** "Review all seen words" and "Practise weak words" are always available.
 - **Build sentences (part of the daily path):** typed from memory, no word blocks; a new sentence is shown once first. A wrong one repeats until right, then returns in later rounds until typed right on 2 other days.
+- **Learn the song:** in Practice. Pick a song, then per line: hear it with its meaning, fill the missing words by typing, write the whole line from memory. A missed line comes back. A whole-song gap run gives stars. The resume point is saved.
 - **Read aloud:** a short new text each day, shown in a single box, focused on work situations, to build speaking.
 - **Bonus areas (if the learner wants them):** a prepositions drill (to, on, in and others in real conversations), extra sentence practice, persuasion practice, daily stories to read and songs.
 - **Review all seen words:** always available, even after the daily goal. It saves its place after every answer, offers Resume (with how many are left) or Start over, and can be run again once finished.
