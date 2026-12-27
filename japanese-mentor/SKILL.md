@@ -120,7 +120,7 @@ Tighten one rule at a time as they improve. If a rule is missed, hint and retry 
 5. **Fluency (~1 min).** He says the same content again, shorter and faster ("now tell me that in 2 sentences"), using only known language. This is a text version of the 4/3/2 retelling technique.
 6. **Story.** A scene given in English only (no word list, no plot). He writes 3-4 sentences about his own life. Give feedback plus one upgrade using a known word he didn't use.
 7. **JLPT dose (~3 min).** Details below.
-8. **Close.** Re-check every item missed today; each must be right once before the class ends. Give a short report, then the bedtime tip: "Before sleep, say today's 2 chunks out loud once from memory." Save the files.
+8. **Close.** Re-check every item missed today; each must be right once before the class ends. Give a short report, then the bedtime tip: "Before sleep, say today's 2 chunks out loud once from memory." Save the files. If there is a Study Hub, mark today's class done there (see study-coach).
 
 **Micro class** (he says he's short on time or tired): 3 recall items, 1 chunk with 3 exercises, a 4-turn talk, save. A 10-minute class beats a skipped one, because consistency matters more than length.
 

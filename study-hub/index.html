@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Study Hub</title>
+<meta name="claude:search" content="A home screen for five learning paths: Japanese, Business English, Electronics, System design and Pitch. Pick a path to open its journal. Looks like a simple study app menu.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+/* tokens + layout: a list of paths, each opening its own journal view */
+:root{--bg:#f4f5f8;--card:#fff;--ink:#171a2b;--mute:#565c73;--line:#dcdfe9;--accent:#3447b5}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111322;--card:#1b1e31;--ink:#eef0fa;--mute:#a9aec6;--line:#2e3249;--accent:#9aa8ff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#111322;--card:#1b1e31;--ink:#eef0fa;--mute:#a9aec6;--line:#2e3249;--accent:#9aa8ff;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:20px 16px 32px}
+h1{font-size:1.6rem;margin:0 0 4px}p{margin:0;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<style>
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin-top:18px}
+.path{display:block;overflow:hidden;background:var(--card);border:1px solid var(--line);border-bottom:5px solid var(--c);border-radius:14px;color:inherit;text-decoration:none}
+.path:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.art{display:block;width:100%;height:auto;aspect-ratio:320/130}.txt{display:block;padding:10px 14px 12px}
+.path b{display:block;font-size:1.15rem}.d{display:block;color:var(--mute);font-size:.9rem}.last{font-size:.75rem;color:var(--accent);font-weight:600}
+.wrap{background:var(--card);border:1px solid var(--line);border-bottom:5px solid var(--c);border-radius:18px;overflow:hidden;position:relative}
+.wrap .path{border:0;border-radius:0;background:none}.wrap.gold{border-color:#d9a11b;box-shadow:0 0 0 1px #d9a11b,0 8px 26px #f2b01e33}
+.seal{position:absolute;top:8px;right:12px;width:62px;height:74px;pointer-events:none;filter:drop-shadow(0 4px 6px #0005)}
+.todo{position:absolute;top:12px;right:12px;display:flex;align-items:center;gap:7px;padding:6px 12px;border-radius:20px;background:#141726e6;color:#fff;font-size:.8rem;font-weight:700;pointer-events:none}
+.todo i{width:8px;height:8px;border-radius:50%;background:#ff7a59;animation:ping 1.6s ease-out infinite}@keyframes ping{0%{box-shadow:0 0 0 0 #ff7a59cc}100%{box-shadow:0 0 0 9px #ff7a5900}}
+.tasks{display:flex;border-top:1px solid var(--line)}.tasks button{flex:1;display:flex;align-items:center;gap:10px;min-height:58px;padding:8px 14px;background:none;border:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.tasks button+button{border-left:1px solid var(--line)}.tasks button:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.dot{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;border:2px dashed #ff7a59}
+.on .dot{border:0;background:linear-gradient(145deg,#ffd76a,#e49b0f);color:#3b2600;font-weight:900}
+.tasks b{display:block;font-size:.92rem;line-height:1.2}.tasks small{display:block;font-size:.76rem;color:var(--mute)}
+.alert{display:flex;align-items:center;gap:14px;margin:14px 0 0;padding:14px 16px;border-radius:18px;background:var(--card);border:1px solid var(--line)}.alert.ok{border-color:#d9a11b;background:linear-gradient(135deg,color-mix(in srgb,#f2b01e 24%,var(--card)),var(--card) 70%)}
+.alert svg{flex:none;width:52px;height:52px}.alert b{display:block;font-size:1.05rem}.alert span{display:block;font-size:.85rem;color:var(--mute)}
+@media(prefers-reduced-motion:reduce){.todo i{animation:none}}
+</style>
+<h1>Study Hub</h1>
+<p>Tap a path to open its journal.</p>
+<div id="alert" class="alert" role="status" hidden></div>
+<nav id="list" aria-label="Learning paths">
+<a class="path" data-k="japanese" style="--c:#b8323a" href="https://claude.ai/artifact/YOUR_JAPANESE_JOURNAL_ID"><svg class="art" viewBox="0 0 320 130" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="130" fill="#f6d9c9"/><circle cx="232" cy="46" r="30" fill="#d8453a"/><path d="M0 130L90 48l26 22 20-14 96 74z" fill="#5b6f9e"/><path d="M90 48L68 68l14-3 8 8 10-9 16 6z" fill="#fff"/><g stroke="#a5232b" stroke-width="9" fill="none"><path d="M205 130V72M275 130V72M195 90h90"/><path d="M185 68q55 9 110 0" stroke-width="11"/></g></svg><span class="txt"><b>Japanese</b><span class="d">Words, kana, sentences and songs</span><span class="last"></span></span></a>
+<a class="path" data-k="english" style="--c:#2b5fa8" href="https://claude.ai/artifact/YOUR_ENGLISH_JOURNAL_ID"><svg class="art" viewBox="0 0 320 130" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="130" fill="#cfe0f5"/><path d="M46 24h130a12 12 0 0 1 12 12v40a12 12 0 0 1-12 12H92l-26 22 4-22H46a12 12 0 0 1-12-12V36a12 12 0 0 1 12-12z" fill="#2b5fa8"/><path d="M56 46h108M56 64h76" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="M178 52h96a12 12 0 0 1 12 12v30a12 12 0 0 1-12 12h-10l4 18-24-18h-66a12 12 0 0 1-12-12V64a12 12 0 0 1 12-12z" fill="#fff"/><g fill="#2b5fa8"><circle cx="200" cy="80" r="6"/><circle cx="226" cy="80" r="6"/><circle cx="252" cy="80" r="6"/></g></svg><span class="txt"><b>Business English</b><span class="d">Concise, persuasive work language</span><span class="last"></span></span></a>
+<a class="path" data-k="electronics" style="--c:#c9a227" href="https://claude.ai/artifact/YOUR_ELECTRONICS_JOURNAL_ID"><svg class="art" viewBox="0 0 320 130" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="130" fill="#14433a"/><g stroke="#6fd0a8" stroke-width="3" fill="none"><path d="M0 30h70l20 20h30M0 100h60l24-24h36M320 36h-60l-20 20h-40M320 104h-80l-18-18h-22"/></g><rect x="118" y="36" width="84" height="58" rx="6" fill="#111a18"/><g stroke="#d9c178" stroke-width="5"><path d="M132 36V22M152 36V22M172 36V22M192 36V22M132 94v14M152 94v14M172 94v14M192 94v14"/></g><circle cx="133" cy="51" r="5" fill="#d9c178"/><circle cx="270" cy="70" r="24" fill="#ffd34d" opacity=".35"/><path d="M258 82V68a12 12 0 0 1 24 0v14z" fill="#ffd34d"/><path d="M264 82v22M276 82v16" stroke="#c9d3d0" stroke-width="3"/></svg><span class="txt"><b>Electronics</b><span class="d">Circuits and Arduino labs</span><span class="last"></span></span></a>
+<a class="path" data-k="system-design" style="--c:#1f7a62" href="https://claude.ai/artifact/YOUR_SYSTEM_DESIGN_JOURNAL_ID"><svg class="art" viewBox="0 0 320 130" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="130" fill="#d5ece3"/><g stroke="#1f7a62" stroke-width="4" fill="none"><path d="M60 65h50M150 65l60-36M150 65l60 36"/></g><g fill="#1f7a62"><rect x="22" y="44" width="42" height="42" rx="8"/><rect x="108" y="40" width="46" height="50" rx="8"/></g><g stroke="#fff" stroke-width="4"><path d="M116 54h30M116 66h30M116 78h30"/></g><rect x="208" y="14" width="66" height="32" rx="7" fill="#fff" stroke="#1f7a62" stroke-width="4"/><g fill="#fff" stroke="#1f7a62" stroke-width="4"><path d="M214 86v26c0 14 54 14 54 0V86"/><ellipse cx="241" cy="86" rx="27" ry="9"/></g></svg><span class="txt"><b>System design</b><span class="d">Trade-offs and interview problems</span><span class="last"></span></span></a>
+<a class="path" data-k="pitch" style="--c:#7440a0" href="https://claude.ai/artifact/YOUR_PITCH_JOURNAL_ID"><svg class="art" viewBox="0 0 320 130" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="130" fill="#e8daf4"/><rect x="96" y="14" width="160" height="88" rx="8" fill="#fff" stroke="#7440a0" stroke-width="5"/><g fill="#a677cc"><rect x="118" y="66" width="20" height="22"/><rect x="150" y="50" width="20" height="38"/><rect x="182" y="34" width="20" height="54"/></g><path d="M118 52l36-16 26 4 48-20M214 20h16v16" stroke="#d98a1f" stroke-width="5" fill="none"/><path d="M176 102v18M150 122h52" stroke="#7440a0" stroke-width="5"/><circle cx="52" cy="52" r="17" fill="#7440a0"/><path d="M24 130v-28c0-36 56-36 56 0v28z" fill="#7440a0"/><path d="M74 88l26-20" stroke="#7440a0" stroke-width="9" stroke-linecap="round"/></svg><span class="txt"><b>Pitch</b><span class="d">Sell a solution and handle objections</span><span class="last"></span></span></a>
+</nav>
+</main>
+<script>
+const links=document.querySelectorAll(".path");
+function mark(){let last;try{last=localStorage.getItem("last")}catch{}
+links.forEach(a=>a.querySelector(".last").textContent=a.dataset.k===last?"Last opened":"")}
+links.forEach(a=>a.addEventListener("click",()=>{try{localStorage.setItem("last",a.dataset.k)}catch{}mark()}));
+mark();
+const WHO={japanese:{days:[1,3,5]},english:{days:[2,4,6]}};
+const pad=n=>String(n).padStart(2,"0");
+const day=()=>{const d=new Date();return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())};
+let ref=null,done=null,shown="",unsub=null;
+const tasksFor=k=>[["journal","Journal"]].concat(WHO[k].days.includes(new Date().getDay())?[["class","Class"]]:[]);
+const SEAL='<svg class="seal" viewBox="0 0 62 74" role="img" aria-label="All done today"><path d="M19 40L10 70l11-5 7 9 6-28zM43 40l9 30-11-5-7 9-6-28z" fill="#c8362f"/><circle cx="31" cy="29" r="28" fill="#f2b01e"/><circle cx="31" cy="29" r="21" fill="#ffd76a" stroke="#a87408" stroke-width="2"/><path d="M20 30l8 8 15-17" fill="none" stroke="#6b4300" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const ring=(n,t)=>'<svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="22" fill="none" stroke="var(--line)" stroke-width="6"/><circle cx="26" cy="26" r="22" fill="none" stroke="#f2b01e" stroke-width="6" stroke-linecap="round" pathLength="100" stroke-dasharray="'+(n/t*100)+' 100" transform="rotate(-90 26 26)" opacity="'+(n?1:0)+'"/><text x="26" y="31" text-anchor="middle" font-size="'+(n===t?20:14)+'" font-weight="700" fill="currentColor">'+(n===t?"🏆":n+"/"+t)+'</text></svg>';
+function paint(){
+ if(!done)return;
+ let total=0,got=0;
+ for(const k in WHO){
+  const a=document.querySelector('.path[data-k="'+k+'"]');
+  let w=a.closest(".wrap");
+  if(!w){w=document.createElement("div");w.className="wrap";w.style.setProperty("--c",a.style.getPropertyValue("--c"));a.before(w);w.append(a)}
+  w.querySelectorAll(".seal,.todo,.tasks").forEach(e=>e.remove());
+  const bar=document.createElement("div");bar.className="tasks";let left=0;
+  for(const[id,label]of tasksFor(k)){
+   const key=k+"_"+id,on=!!done[key];total++;if(on)got++;else left++;
+   const b=document.createElement("button");b.type="button";b.className=on?"on":"";b.setAttribute("aria-pressed",on);
+   b.innerHTML='<span class="dot" aria-hidden="true">'+(on?"✓":"")+'</span><span><b>'+label+'</b><small>'+(on?"Completed":"Tap when done")+'</small></span>';
+   b.onclick=()=>toggle(key);bar.append(b)}
+  w.classList.toggle("gold",!left);
+  if(left){const s=document.createElement("span");s.className="todo";s.innerHTML="<i></i>"+left+" to do today";w.append(s)}
+  else w.insertAdjacentHTML("beforeend",SEAL);
+  w.append(bar)}
+ const al=document.getElementById("alert"),left=total-got;al.hidden=false;al.className="alert"+(left?"":" ok");
+ al.innerHTML=ring(got,total)+'<div><b>'+(left?left+(left>1?" tasks":" task")+" to go today":"All done today!")+'</b><span>'+(left?"Keep your streak going.":"Your daily commitments are complete.")+'</span></div>'}
+let db=null,chain=Promise.resolve();
+function fail(){const al=document.getElementById("alert");al.hidden=false;al.className="alert";al.textContent="Could not reach your saved tasks. Reopen the hub to try again."}
+function watch(){
+ if(!db||shown===day())return;
+ shown=day();done=null;if(unsub)unsub();
+ ref=db.doc("done/"+shown);
+ unsub=ref.onSnapshot(s=>{if(!s.exists&&s.metadata&&s.metadata.fromCache)return;done=s.exists?{...s.data()}:{};paint()},fail)}
+function toggle(key){
+ done={...done,[key]:!done[key]};paint();
+ const data={...done},target=ref;
+ chain=chain.then(()=>target.set(data)).catch(fail)}
+(async()=>{db=window.claude?await claude.use("db"):null;if(db)watch()})();
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)watch()});
+setInterval(watch,60000);
+</script>
+</body>
+</html>

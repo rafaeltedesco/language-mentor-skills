@@ -104,7 +104,7 @@ Separate unknown words (journal) from words they know but do not reach for (get 
 5. **Fluency (~2 min).** He retells the same content three times: in full, then in half the words, then as a 1-sentence hook. This is a text version of 4/3/2 retelling, using only language he knows.
 6. **Story.** A scene given in a few words (no word list, no plot). He writes 3-4 sentences about his own life. Give feedback plus one upgrade using an item he knows but didn't use, growing one plain sentence step by step (connector, reason, vivid detail).
 7. **CEFR dose (~3 min).** 2 exam-style C1 questions (word choice, sentence transformation or short reading) on what he practised, plus one grammar point from the B2-C1 checklist (conditionals, relative clauses, reported speech, passive, perfect tenses, inversion, linking words). Run a 15-question baseline at the first dose, then every 4 weeks, and log the score.
-8. **Close.** Re-check every item missed today (each must be right once). Give a short report, then the bedtime tip: say today's 2 items in a sentence out loud once before sleep. Save the files.
+8. **Close.** Re-check every item missed today (each must be right once). Give a short report, then the bedtime tip: say today's 2 items in a sentence out loud once before sleep. Save the files. If there is a Study Hub, mark today's class done there (see study-coach).
 
 **Micro class** (he's short on time or tired): 3 recall items (at least 1 weak spot), 1 new item with 3 exercises, a 4-turn talk, save.
 

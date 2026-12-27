@@ -17,6 +17,9 @@ The same mentoring method, applied to engineering:
 | `pitch-mentor` | Selling a technical solution: fast reading, concise explanations, objections and presentations, with a Pitch Journal page |
 | `engineering-mentor` | Skills for forward deployed, product and AI engineers: client discovery, AI evaluation, decisions, interviews and meetings |
 
+## Study Hub
+`study-hub/` is a home page that opens every journal and calls out what is still pending today.
+
 ## Install
 
 Zip a skill folder (`zip -r japanese-mentor.zip japanese-mentor`) and upload it in Claude's skill settings. Then say "start Japanese class", "start English class", "start electronics lesson", "start system design" or "start my engineering session". Memory needs to be on so progress is kept.
