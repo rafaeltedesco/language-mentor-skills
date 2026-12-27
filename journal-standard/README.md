@@ -6,3 +6,9 @@
 - **Learn before apply:** explain the concept, review it with spaced repetition, then use it in a lab. No trial and error without the why.
 - **Companion:** an original character that grows with XP from saved evidence and never shrinks; every stage is pictured, five small rewards sit inside each stage, and a new stage plays an evolution scene (respect reduced motion).
 - Keep progress keys and ids when editing, so saved results still load.
+
+## Shared shop
+`shop.js` draws the shop (buy, use, sell). `journey-shop.js` connects it to `journey.js` for journals that use the shared companion. A journal passes `Shop.init` its data, save function, coin balance and base character art.
+
+- **Shop (same everywhere):** characters with evolutions (30 coins), pets (15), scenes (20) and a defense potion (5). Anything can be sold back for half the price; selling the item in use goes back to the default. A potion saves progress once when a wrong answer would set it back.
+- In `shop.js`, `spend` receives a negative number on a sale.

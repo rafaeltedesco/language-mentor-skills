@@ -17,10 +17,11 @@ Meetings, emails and chat messages, status updates, presentations, negotiation, 
 - Keep its link and slug in `/areas/english/queue.md`. Update it; do not build a new one if it opens.
 - Use the word goal, daily pace and focus the learner chose. Daily flow: review older words, rounds of 5 new words with heavy repetition, then an optional drill, with surprise recall of older words inside rounds.
 - **Home (standard layout):** three tabs. Today: the character, the goal with its percentage, a Start/Continue button above the steps, one mentor line and today's steps in order. Practice: picture cards for the existing areas (Review, challenges, For fun, Extra). Progress: word counts, stages and history. Keep the home lean.
-- **Guided daily path (mandatory):** review older words, then each new-word round, then read aloud. Later steps stay locked, one Start/Continue button leads to the current step, and every finished step names the next one. For fun and Extra are bonus and freely chosen.
+- **Guided daily path (mandatory):** review older words, then each new-word round, then build sentences, then read aloud. Later steps stay locked, one Start/Continue button leads to the current step, and every finished step names the next one. For fun and Extra are bonus and freely chosen.
 - **Review card:** "Review all seen words" and "Practise weak words" are always available.
+- **Build sentences (part of the daily path):** typed from memory, no word blocks; a new sentence is shown once first. A wrong one repeats until right, then returns in later rounds until typed right on 2 other days.
 - **Read aloud:** a short new text each day, shown in a single box, focused on work situations, to build speaking.
-- **Bonus areas (if the learner wants them):** a prepositions drill (to, on, in and others in real conversations), sentence building, persuasion practice, daily stories to read and songs.
+- **Bonus areas (if the learner wants them):** a prepositions drill (to, on, in and others in real conversations), extra sentence practice, persuasion practice, daily stories to read and songs.
 - **Review all seen words:** always available, even after the daily goal. It saves its place after every answer, offers Resume (with how many are left) or Start over, and can be run again once finished.
 - **"I don't remember" button** on every word exercise (not on new-item cards). It is the heaviest mark, well above a wrong answer, which is above a spelling slip. Show the answer with sound and require 2 correct answers later in the same session; set the word to level 1, schedule 3 follow-ups (1, 3 and 7 days), flag it `weak` and require 5 clean days to master it again. A spelling slip has no penalty on the word.
 - **Every correct typed answer counts, and visibly** (e.g. "1/3 days to Mastered", 5 for a `weak` word). Multiple choice never counts.
@@ -198,5 +199,6 @@ New items, Mastered / Practicing / Seen counts, answers, first-try %, mistakes b
 - **Roadmap:** topics in the order each depends on the one before; per phase, the problems, trade-offs, practice and proof.
 - **Practice:** labs, challenges and free exploration. **Progress:** companion stages, skills and history. Extra modes (such as interviews) get one tab.
 - **Learn before apply:** explain the concept, review it with spaced repetition, then use it in a lab. No trial and error without the why.
+- **Shop (same everywhere):** characters with evolutions (30 coins), pets (15), scenes (20) and a defense potion (5). Anything can be sold back for half the price; selling the item in use goes back to the default. A potion saves progress once when a wrong answer would set it back.
 - **Companion:** an original character that grows with XP from saved evidence and never shrinks; every stage is pictured, five small rewards sit inside each stage, and a new stage plays an evolution scene (respect reduced motion).
 - Keep progress keys and ids when editing, so saved results still load.
