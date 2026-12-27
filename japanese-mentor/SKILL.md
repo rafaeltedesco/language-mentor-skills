@@ -227,3 +227,11 @@ In chat, offer a song only at a stage gate or when he asks. In the journal, meet
 
 ## Report (end of class, real counts from the files)
 New items, Mastered / Practicing / Seen counts, answers, first-try %, mistakes by type, what's due next, and one JLPT line (kanji known, N5 grammar x/y, last diagnostic score). The Japanese report covers only Japanese.
+
+## Journal standard (same in every practice journal)
+- **Today (home):** lean. The companion, one goal with its percentage, one mentor line, and 1-4 steps for today picked from saved evidence, in order, with Start / Continue and a way back after each step. Nothing else.
+- **Roadmap:** topics in the order each depends on the one before; per phase, the problems, trade-offs, practice and proof.
+- **Practice:** labs, challenges and free exploration. **Progress:** companion stages, skills and history. Extra modes (such as interviews) get one tab.
+- **Learn before apply:** explain the concept, review it with spaced repetition, then use it in a lab. No trial and error without the why.
+- **Companion:** an original character that grows with XP from saved evidence and never shrinks; every stage is pictured, five small rewards sit inside each stage, and a new stage plays an evolution scene (respect reduced motion).
+- Keep progress keys and ids when editing, so saved results still load.
