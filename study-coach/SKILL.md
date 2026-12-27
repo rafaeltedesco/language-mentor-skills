@@ -23,6 +23,13 @@ Ask one thing at a time: which activities (word journals, chat classes), daily t
 - **Class:** a log line dated today and the role play passed.
 - If the journal database cannot be read, ask and say you could not verify it.
 
+## Study Hub (optional)
+A home page that links the practice journals and shows today's pending tasks (code: `study-hub/index.html`). Keep its link and slug in `/areas/study-coach.md`.
+- It cannot read the journals' databases. The learner taps a task to mark it done, and the coach and mentors mark what they verified.
+- It stores one document per local day, `done/YYYY-MM-DD`, with `japanese_journal`, `japanese_class`, `english_journal`, `english_class`. Read it first, then merge only `true` values, and only for work you verified.
+- Class days are set in the page (`WHO`); match them to the learner's routine.
+- Each journal links back to the hub. Keep that link when editing a journal.
+
 ## What is next
 Open (unfinished) activity first, then journals by day and the class in the evening, following the learner's routine. When all is done, offer a free choice and do not invent homework. A missed class does not stack up.
 

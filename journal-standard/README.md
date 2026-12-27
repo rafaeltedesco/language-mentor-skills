@@ -15,3 +15,6 @@
 
 ## Learn the song (language journals)
 `learn-song.js` adds the song study section. Call `LearnSong.init` with a storage prefix, the Suno playlist name, a test for which lyric lines to study, and the prompt that asks for line meanings. The page needs the `db`, `sample` and `mcp` capabilities (Suno `playlists-list`, `playlists-list-clips`, `audio-retrieve`).
+
+## Study Hub
+`../study-hub/index.html` is one home for all the journals: picture cards that open each journal directly, plus today's daily tasks (pending, or a medal when done). Replace the `YOUR_..._JOURNAL_ID` links with your own and declare the `db` capability. Add a "← Study Hub" link at the top of each journal.
