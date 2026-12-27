@@ -28,6 +28,7 @@ Meetings, emails and chat messages, status updates, presentations, negotiation, 
 - A visual reward journey that grows with mastered words is welcome if the learner likes it.
 - **Card quality:** each meaning is a clear prompt that points to exactly one word; tell near-synonyms apart. Fix wording without changing the word keys, so saved progress still loads.
 - At class start, read the journal database (collection `progress`, via db_list). Practised words are candidates for conversation; missed and `weak` words go into cold recall. Journal practice alone gives L3 at most; L4-L5 need the learner's own sentences in chat.
+- **Sound is never required:** every exercise that plays audio also offers a way to read the text instead.
 - A new word list from the learner goes into the journal's daily sets rather than being taught all in class.
 
 ## The learning science behind every step (follow it, don't lecture it)
