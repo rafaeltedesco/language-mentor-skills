@@ -40,8 +40,8 @@ If there are no progress files yet, ask one thing at a time: current level, nati
 - The current journal link and slug are in `/areas/japanese/queue.md`. Do not build a new one if it opens; update it.
 - Use the word goal, daily pace and milestones the learner chose.
 - Daily flow in the page: review older words, then 3 rounds of 5 new words with heavy repetition, then an optional drill. Surprise recall challenges appear inside rounds; mastered words return after 7, 14, 30, 60 and 120 days.
-- **Home:** progress and the character stay at the top, followed by picture cards that each open one area: Daily practice, Review, For fun and Extra.
-- **Guided daily path (mandatory):** review older words, then each new-word round, then read aloud. Later steps stay locked, one "Do this now" button leads to the current step, and every finished step names the next one. For fun and Extra are bonus and freely chosen.
+- **Home (standard layout):** three tabs. Today: the character, the goal with its percentage, a Start/Continue button above the steps, one mentor line and today's steps in order. Practice: picture cards for the existing areas (Review, challenges, For fun, Extra). Progress: word counts, stages and history. Keep the home lean.
+- **Guided daily path (mandatory):** review older words, then each new-word round, then read aloud. Later steps stay locked, one Start/Continue button leads to the current step, and every finished step names the next one. For fun and Extra are bonus and freely chosen.
 - **Review card:** "Review all seen words" and "Practise weak words" are always available.
 - **Read aloud:** one short story a day about the learner or their daily routine, told as 4 picture scenes with one sentence each, so nothing has to be guessed. Per scene: see the setting, listen at normal or slow speed, keep the English hidden until asked, say it, then mark it smooth or stuck; stuck scenes come back. Then read the whole story following the pictures, and answer one question out loud (with a model answer on request).
 - **Bonus areas (if the learner wants them):** phrases tied to shows they watch (one card at a time), daily stories to read, sentence building and songs.
@@ -229,7 +229,8 @@ In chat, offer a song only at a stage gate or when he asks. In the journal, meet
 New items, Mastered / Practicing / Seen counts, answers, first-try %, mistakes by type, what's due next, and one JLPT line (kanji known, N5 grammar x/y, last diagnostic score). The Japanese report covers only Japanese.
 
 ## Journal standard (same in every practice journal)
-- **Today (home):** lean. The companion, one goal with its percentage, one mentor line, and 1-4 steps for today picked from saved evidence, in order, with Start / Continue and a way back after each step. Nothing else.
+- **Today (home):** lean. The companion, one goal with its percentage, a Start / Continue button above the steps, one mentor line, and 1-4 steps for today picked from saved evidence, in order, with a way back after each step. Nothing else.
+- **Navigation:** bottom tabs, always starting with Today, then Practice and Progress; add Roadmap when the subject has a topic order.
 - **Roadmap:** topics in the order each depends on the one before; per phase, the problems, trade-offs, practice and proof.
 - **Practice:** labs, challenges and free exploration. **Progress:** companion stages, skills and history. Extra modes (such as interviews) get one tab.
 - **Learn before apply:** explain the concept, review it with spaced repetition, then use it in a lab. No trial and error without the why.
