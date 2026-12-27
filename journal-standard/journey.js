@@ -21,14 +21,17 @@ s+=E.slice(0,extras).join("");
 const v=document.createElementNS(NS,"svg");v.setAttribute("viewBox","0 0 120 120");v.setAttribute("class","pet");v.setAttribute("role","img");v.innerHTML=s;return v}
 const EXTRA=["a toolbox","a camera drone","a star","a flag","a crystal"];
 const where=(cfg,points)=>{let n=0;cfg.stages.forEach((s,i)=>{if(points>=s[0])n=i});const next=cfg.stages[n+1],from=cfg.stages[n][0],step=next?(next[0]-from)/6:0,extras=next?Math.min(5,Math.floor((points-from)/step)):5;return{n,next,extras,name:cfg.stages[n][1],toExtra:next&&extras<5?Math.ceil(from+step*(extras+1)-points):0}};
+/* a bought character can replace the default companion */
+let skin=null;const setSkin=s=>{skin=s};
+const paint=(stage,extras,hue)=>(skin&&skin.art(stage))||(skin?skin.decorate(draw(stage,extras,hue)):draw(stage,extras,hue)),named=(stage,name)=>(skin&&skin.name(stage))||name;
 const h=(t,text,cls)=>{const e=document.createElement(t);if(text)e.textContent=text;if(cls)e.className=cls;return e};
 /* goal block for the home page. cfg:{stages:[[points,name]],hue,goal,pct} */
-function view(cfg,points){const w=where(cfg,points),box=h("section",null,"journey"),pic=draw(w.n,w.extras,cfg.hue);pic.setAttribute("aria-label",w.name);
+function view(cfg,points){const w=where(cfg,points),box=h("section",null,"journey"),pic=paint(w.n,w.extras,cfg.hue);pic.setAttribute("aria-label",named(w.n,w.name));
 const bar=h("div",null,"bar"),i=h("i");i.style.width=cfg.pct+"%";bar.append(i);
-box.append(pic,h("b",w.name),h("small",w.toExtra?`${w.toExtra} XP to ${EXTRA[w.extras]}`:w.next?`${w.next[0]-points} XP to grow into ${w.next[1]}`:"Fully grown"),h("small",`Goal: ${cfg.goal} · ${cfg.pct}%`),bar);return box}
-function gallery(cfg,points){const w=where(cfg,points),g=h("div",null,"stages");cfg.stages.forEach((s,i)=>{const t=h("figure",null,i<=w.n?"won":"");t.append(draw(i,i<w.n?5:i===w.n?w.extras:0,cfg.hue),h("figcaption",`${s[1]} · ${s[0]} XP`));g.append(t)});return g}
+box.append(pic,h("b",named(w.n,w.name)),h("small",w.toExtra?`${w.toExtra} XP to ${EXTRA[w.extras]}`:w.next?`${w.next[0]-points} XP to grow into ${named(w.n+1,w.next[1])}`:"Fully grown"),h("small",`Goal: ${cfg.goal} · ${cfg.pct}%`),bar);return box}
+function gallery(cfg,points){const w=where(cfg,points),g=h("div",null,"stages");cfg.stages.forEach((s,i)=>{const t=h("figure",null,i<=w.n?"won":"");t.append(paint(i,i<w.n?5:i===w.n?w.extras:0,cfg.hue),h("figcaption",`${named(i,s[1])} · ${s[0]} XP`));g.append(t)});return g}
 /* plays once when a new stage is reached */
 function evolve(cfg,from,to,sfx){document.querySelectorAll("dialog.evolve").forEach(x=>x.remove());const d=h("dialog",null,"evolve"),stage=h("div",null,"rays"),title=h("h2","Something is happening…"),ok=h("button","Continue","go");ok.type="button";ok.onclick=()=>d.close();d.onclose=()=>d.remove();
-stage.append(draw(from,5,cfg.hue));stage.className="rays shaking";d.append(title,stage,ok);document.body.append(d);d.showModal();
-const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;setTimeout(()=>{stage.className="rays burst";stage.replaceChildren(draw(to,0,cfg.hue));title.textContent=`It grew into ${cfg.stages[to][1]}!`;sfx&&sfx()},calm?0:1400)}
-return{view,gallery,evolve,where,draw}})();
+stage.append(paint(from,5,cfg.hue));stage.className="rays shaking";d.append(title,stage,ok);document.body.append(d);d.showModal();
+const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;setTimeout(()=>{stage.className="rays burst";stage.replaceChildren(paint(to,0,cfg.hue));title.textContent=`It grew into ${named(to,cfg.stages[to][1])}!`;sfx&&sfx()},calm?0:1400)}
+return{view,gallery,evolve,where,draw,setSkin}})();

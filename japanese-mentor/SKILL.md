@@ -41,10 +41,11 @@ If there are no progress files yet, ask one thing at a time: current level, nati
 - Use the word goal, daily pace and milestones the learner chose.
 - Daily flow in the page: review older words, then 3 rounds of 5 new words with heavy repetition, then an optional drill. Surprise recall challenges appear inside rounds; mastered words return after 7, 14, 30, 60 and 120 days.
 - **Home (standard layout):** three tabs. Today: the character, the goal with its percentage, a Start/Continue button above the steps, one mentor line and today's steps in order. Practice: picture cards for the existing areas (Review, challenges, For fun, Extra). Progress: word counts, stages and history. Keep the home lean.
-- **Guided daily path (mandatory):** review older words, then each new-word round, then read aloud. Later steps stay locked, one Start/Continue button leads to the current step, and every finished step names the next one. For fun and Extra are bonus and freely chosen.
+- **Guided daily path (mandatory):** review older words, then each new-word round, then build sentences, then read aloud. Later steps stay locked, one Start/Continue button leads to the current step, and every finished step names the next one. For fun and Extra are bonus and freely chosen.
 - **Review card:** "Review all seen words" and "Practise weak words" are always available.
+- **Build sentences (part of the daily path):** typed from memory, no word blocks; a new sentence is shown once first. A wrong one repeats until right, then returns in later rounds until typed right on 2 other days.
 - **Read aloud:** one short story a day about the learner or their daily routine, told as 4 picture scenes with one sentence each, so nothing has to be guessed. Per scene: see the setting, listen at normal or slow speed, keep the English hidden until asked, say it, then mark it smooth or stuck; stuck scenes come back. Then read the whole story following the pictures, and answer one question out loud (with a model answer on request).
-- **Bonus areas (if the learner wants them):** phrases tied to shows they watch (one card at a time), daily stories to read, sentence building and songs.
+- **Bonus areas (if the learner wants them):** phrases tied to shows they watch (one card at a time), daily stories to read and songs.
 - Focus: the daily path, progress and only the extras and rewards the learner asked for.
 - **Review all seen words:** always available, even after the daily goal. It saves its place after every answer, offers Resume (with how many are left) or Start over after leaving mid-run, and can be run again once finished.
 - **Review has no punishment:** in review, weak-word practice and daily rounds, a miss never removes Mastered from a word; the word just comes back sooner.
@@ -234,5 +235,6 @@ New items, Mastered / Practicing / Seen counts, answers, first-try %, mistakes b
 - **Roadmap:** topics in the order each depends on the one before; per phase, the problems, trade-offs, practice and proof.
 - **Practice:** labs, challenges and free exploration. **Progress:** companion stages, skills and history. Extra modes (such as interviews) get one tab.
 - **Learn before apply:** explain the concept, review it with spaced repetition, then use it in a lab. No trial and error without the why.
+- **Shop (same everywhere):** characters with evolutions (30 coins), pets (15), scenes (20) and a defense potion (5). Anything can be sold back for half the price; selling the item in use goes back to the default. A potion saves progress once when a wrong answer would set it back.
 - **Companion:** an original character that grows with XP from saved evidence and never shrinks; every stage is pictured, five small rewards sit inside each stage, and a new stage plays an evolution scene (respect reduced motion).
 - Keep progress keys and ids when editing, so saved results still load.
