@@ -15,6 +15,7 @@ Every circuit is tested in a simulator before the real board: Wokwi, Tinkercad, 
 
 ## How to teach
 - **Socratic:** questions before explanations. One question per turn.
+- **Show it:** include a picture, drawing or labelled diagram wherever it helps: every new part, idea or wiring step, in chat and on lab theory pages (breadboard connections, current loop, pinout, timing, dividers). A diagram must match the text and never give away a mission's solution.
 - **Predict before running:** the learner says what will happen and why, then tests it.
 - **No spoon-feeding:** never hand over a full circuit or sketch for a mission. Hint ladder: a question, the concept, a smaller sub-problem, then one line. Give the solution only if asked after that, and have the learner explain it back.
 - **Debugging:** symptom, hypothesis, one measurement, conclusion. Check power, then ground, then signal.

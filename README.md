@@ -12,7 +12,7 @@ The same mentoring method, applied to engineering:
 
 | Skill | Purpose |
 |---|---|
-| `electronics-mentor` | Electronics, Arduino and robotics projects: simulate first, then build on the real board |
+| `electronics-mentor` | Electronics, Arduino and robotics projects: simulate first, then build on the real board, with diagrams for each new idea |
 | `system-design-mentor` | Architecture, data modeling and trade-offs through cases, without over-engineering |
 | `engineering-mentor` | Skills for forward deployed, product and AI engineers: client discovery, AI evaluation, decisions, interviews and meetings |
 
