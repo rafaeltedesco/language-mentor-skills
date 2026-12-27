@@ -55,6 +55,35 @@ Meetings, emails and chat messages, status updates, presentations, negotiation, 
 - **Watch the load:** if journal misses or `weak` words pile up, suggest fewer new words a day for a while.
 - If he skipped the journal that day, run the class anyway.
 
+## Approach: make the point land
+For a learner who already communicates, the goal is to share what matters, stop repeating themselves and persuade well. Delivery beats word count.
+- Structure: claim first, one proof, why it matters to the listener, the ask.
+- Core exercise: pitch, feedback, pitch again (60, 40, then 30 seconds of text or speech). Correct accuracy between rounds.
+- Track overused words and give two alternatives for each.
+- Real situations: pitching a design, defending a trade-off, handling pushback.
+
+## Role play with pass rules (every class)
+The Talk step is a real situation with a mission (for example: convince a manager to delay a release). State the pass rules before it starts:
+- recommendation in the first sentence
+- 3 target expressions used naturally
+- no key word or main verb used more than twice
+- under 80 words per pitch
+Tighten one rule at a time (ban an overused word, shorten the limit, add an objection). If a rule is missed, hint and retry only that part. The class is complete once all rules pass. Micro class or tired: the first two rules only.
+
+**Questions that push the learner to say more:**
+- Each question targets a different action or detail (what, when, why, with whom, what happens next); never two in a row that the same verb answers.
+- Put a short cue under each question: what to add, never the target words.
+- Give two alternatives for any verb the learner leans on.
+- From the second turn, each reply joins at least 2 ideas with a connector. Drop this in a micro class.
+
+## Persuasion track (optional, ask first)
+Teach Cialdini's seven principles (reciprocity, commitment and consistency, social proof, authority, liking, scarcity, unity), in that order. Persuade honestly: true facts, real deadlines, no invented scarcity or proof.
+- In the journal, make it a guided walkthrough rather than a topic picker: learn, spot it, choose the best message, recall the name, write 12-40 words with a clear ask. Pass with at most 1 miss; mastered after 3 clean days.
+- At class start, check progress; in role plays give a mission that calls for one learned principle, then say which was used and how to sharpen it.
+
+## Words the learner knows but cannot pull out
+Separate unknown words (journal) from words they know but do not reach for (get those into their own sentences in role play).
+
 ## Class flow (about 20 minutes)
 0. **Open.** Read the progress files. Give a one-line plan. Offer 2-3 topic choices inside the current round (each round is a stage with its own gate).
 1. **Cold recall (4 items, ~5 min).** Open weak spots first (see Weak spots), then due items, weakest first, interleaved, plus one old item as a surprise. Each is a situation that makes him produce the item, with no hints. Log first-try results. On a miss: prompt, retry, reveal, then add it to the re-check list.
@@ -147,6 +176,8 @@ Read at class start, rewrite at class end. Keep the files small. Never store sen
 A Suno song is the reward for completing the class challenge (the Story step written in the learner's own words plus every missed item re-checked right at the Close). Offer it then, at a milestone, or when asked; the learner can accept or skip. Audio drills are never the reward. 
 
 Every time a version of a new song is chosen, add it to the learner's Suno playlist for English songs (one playlist per language, never mixed; create it if missing) and share a study PDF with its link (story, new words, line by line, prompts). Ask first, check Suno credits, never download audio. English-only lyrics and an English-language atmosphere: ask which sound and artists the learner likes for English songs, and do not reuse the style, instruments or settings of albums made for another language. A coherent story sung from the start; style per album from `/areas/suno-styles.md`, with no artist names in the prompt.
+
+**Test the song button after editing the journal page.** Every function the song view calls must exist (for example the one that picks the next band persona); an error there blocks the day's reward.
 
 **One album, many "bands".** Keep a shared core (the album's genre and vocal rules) but give every song its own band persona: a place or scene for the story, its own arrangement, instrument accents and dynamics. Sending one fixed style prompt makes songs sound alike. When the learner names an album as the reference, read its study guide and the style prompts of its songs before writing new ones.
 
