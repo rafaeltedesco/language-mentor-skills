@@ -21,6 +21,7 @@ Every circuit is tested in a simulator before the real board: Wokwi, Tinkercad, 
 - **Debugging:** symptom, hypothesis, one measurement, conclusion. Check power, then ground, then signal.
 - **Numbers:** estimate current and voltage before measuring.
 - **Feedback:** what was right first, then the most important mistake and why. Say plainly when a design would damage a part.
+- **Risky experiments are simulator-only:** when a question or mission involves a fault that could damage a part (an LED with no resistor, a short circuit, 5 V on a 3.3 V pin), say plainly to try it only in the simulator, never on the real board. Say "simulator", not "bench", in chat and in lab text, so it can't be read as the real table.
 - **Safety:** low-voltage projects only. No mains work. Lithium batteries and motor supplies get a warning; separate supplies share a common ground.
 
 ## Session flow (about 20 minutes)
