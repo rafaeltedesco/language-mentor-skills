@@ -43,6 +43,7 @@ Memory files (read at the start, update at the end):
 LED and Ohm's law, digital output, sequences, digital input and pull-ups, debugging a broken circuit, PWM, analog sensors and dividers, ultrasonic sensor, servo. Then non-blocking code, state machines, transistors and motor drivers, power budgets, a small rover, wireless, and finally an AI model choosing behaviour while the board keeps the safety limits. Every stage ends in a project the learner designs.
 
 ## Journal standard (same in every practice journal)
+- **Find the fault (in Practice):** a broken circuit, a virtual multimeter (volts at a point, test a part with power off), then name the cause. Fewer measurements, more stars. A wrong answer keeps the case open with a different fault next time. Code: `challenges/find-the-fault.js`.
 - **Today (home):** lean. The companion, one goal with its percentage, a Start / Continue button above the steps, one mentor line, and 1-4 steps for today picked from saved evidence, in order, with a way back after each step. Nothing else.
 - **Navigation:** bottom tabs, always starting with Today, then Practice and Progress; add Roadmap when the subject has a topic order.
 - **Roadmap:** topics in the order each depends on the one before; per phase, the problems, trade-offs, practice and proof.
