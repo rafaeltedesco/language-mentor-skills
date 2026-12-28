@@ -74,4 +74,5 @@ Monthly: rerun one old case with a harder twist and compare both answers side by
 - **Practice:** labs, challenges and free exploration. **Progress:** companion stages, skills and history. Extra modes (such as interviews) get one tab.
 - **Learn before apply:** explain the concept, review it with spaced repetition, then use it in a lab. No trial and error without the why.
 - **Companion:** an original character that grows with XP from saved evidence and never shrinks; every stage is pictured, five small rewards sit inside each stage, and a new stage plays an evolution scene (respect reduced motion).
+- **Worn items never cover the face:** head items sit above the head, badges on the chest, gadgets beside the body. Check every stage with its rewards on before publishing.
 - Keep progress keys and ids when editing, so saved results still load.
