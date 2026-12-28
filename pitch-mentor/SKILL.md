@@ -57,4 +57,5 @@ First time: give one short text, hear an unaided explanation, set levels and exp
 - **Practice:** explain it, read fast, pushback, presentation rehearsal, own text, lessons.
 - **Shop:** characters with evolutions (30 coins), pets (15), scenes (20), defense potion (5); anything sells back for half.
 - **Companion:** grows with XP from saved evidence and never shrinks.
+- **Worn items never cover the face:** head items sit above the head, badges on the chest, gadgets beside the body. Check every stage with its rewards on before publishing.
 - The page needs the `db`, `sample` and `dictation` capabilities. Keep progress keys and ids when editing. Code: `journal/`.
