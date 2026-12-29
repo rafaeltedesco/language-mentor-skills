@@ -41,7 +41,72 @@ const lessonsDone=()=>LESSONS.filter(l=>lrec(l.id).done).length;
 function lesson(l){const r=lrec(l.id);let i=r.done?0:Math.min(r.page||0,l.pages.length);
 const show=()=>{window.scrollTo(0,0);const c=el("div",null,"card"),n=l.pages.length+1,pg=l.pages[i];c.append(el("p",`${l.title} · ${i+1} of ${n}`,"small"));
 if(pg){c.append(el("h2",pg.h));if(pg.art)c.append(ART[pg.art]());pg.p.forEach(t=>c.append(el("p",t)));if(pg.res)c.append(bandInfo(pg.res));
-const[q,opts,why]=pg.ask,box=el("div",null,"think"),nx=btn("Next",()=>{i++;r.page=i;keep();show()},"go");nx.hidden=true;box.append(el("b","🤔 "+q));let done=false;
+const[q,opts,why]=pg.ask,box=el("div",null,"think"),nx=btn("Next",()=>{i++;r.page=i;keep();show()},"go");nx.hidden=true;box.append(el("b","🤔 "+q),...qpic(q));let done=false;
 mix(opts).forEach(o=>box.append(btn(o,e=>{if(done)return;done=true;const ok=o===opts[0];e.target.classList.add(ok?"yes":"no");box.querySelectorAll("button").forEach(b=>{if(b.textContent===opts[0])b.classList.add("yes")});sound(ok?880:200);box.append(el("p",why,"hint"));nx.hidden=false})));c.append(box,nx)}
 else{c.append(el("h2","🧪 Try it yourself"),el("p",l.try),btn("✓ Finish lesson",()=>{r.done=true;r.page=0;push("progress/lesson-"+l.id,{lesson:l.id,done:true,page:0,at:new Date().toISOString()});labChanged();go(roadmap)},"go"),btn("Open the Free lab",()=>{view="activity";go(()=>bench(null));tabs()}))}
 if(i)c.append(btn("Back",()=>{i--;show()},"quiet"));app.replaceChildren(btn("← Roadmap",()=>go(roadmap)),c)};show()}
+
+/* ===== A drawing for every question. It shows the setup, never the answer ===== */
+const qTxt=(x,y,t,s="")=>`<text x="${x}" y="${y}" ${s}>${t}</text>`;
+/* series path: items are ["r",label], ["led",label], ["rev",label] */
+const qChain=(from,items,to,ask="")=>{const step=220/items.length;let s=aw("M50 50H270")+ad(50,50)+ad(270,50)+qTxt(26,54,from)+qTxt(296,54,to);
+items.forEach(([k,l],i)=>{const x=50+step*i+step/2;if(k==="r")s+=ar(x-22,41,44,18);else{const d=k==="rev"?-1:1;s+=`<rect x="${x-12}" y="38" width="24" height="24" style="fill:var(--card)"/><path d="M${x-9*d} 40L${x+9*d} 50L${x-9*d} 60Z" fill="#ff3b3b"/>`+aw(`M${x+9*d} 40V60`)}s+=qTxt(x,31,l||"")});
+return art(90,"Circuit drawing: "+from+", "+items.map(i=>(i[0]==="r"?"resistor ":i[0]==="rev"?"reversed LED ":"LED ")+(i[1]||"")).join(", ")+", "+to,s+qTxt(160,82,ask,'style="font-weight:700"'))};
+/* branches between the same two rails */
+const qPar=(from,labels,ask="")=>{const n=labels.length,xs=labels.map((_,i)=>90+i*(n>2?80:110));let s=aw(`M40 30H${xs[n-1]}M40 110H${xs[n-1]}`)+qTxt(80,20,from)+qTxt(40,128,"GND");
+xs.forEach((x,i)=>{s+=aw(`M${x} 30V110`)+ar(x-9,50,18,40)+labels[i].split(" + ").map((t,j)=>qTxt(x+36,74+j*15,(j?"+ ":"")+t)).join("")});return art(150,`${n} parallel branches between ${from} and GND`,s+qTxt(160,146,ask,'style="font-weight:700"'))};
+const qDiv=(top,bot,ask="Vout = ?",out="Vout")=>art(170,`Divider: 5 V, ${top} on top, ${bot} at the bottom, ${out} between them`,aw("M120 22V148M120 82H220")+qTxt(120,14,"5 V")+ar(111,32,18,36)+qTxt(70,54,top)+ar(111,96,18,36)+qTxt(70,118,bot)+ad(120,82)+qTxt(250,86,out)+qTxt(120,163,"GND")+qTxt(240,135,ask,'style="font-weight:700"'));
+const qCode=lines=>{const d=el("pre",lines.join("\n"),"serial");d.style.whiteSpace="pre-wrap";return d};
+/* a piece of the breadboard, holes only: the hidden metal strips are what is being asked */
+const qBoard=()=>{let s=`<rect x="70" y="8" width="180" height="150" rx="10" style="fill:var(--board);stroke:currentColor"/>`;[..."abcde"].forEach((r,j)=>{const y=38+j*26;s+=qTxt(84,y+4,r);[5,6,7,8,9].forEach((c,i)=>{const x=110+i*30,on=c===7&&(r==="a"||r==="e");s+=`<circle cx="${x}" cy="${y}" r="${on?8:5}" style="fill:${on?"#ff9500":"var(--hole)"}"/>`})});[5,6,7,8,9].forEach((c,i)=>s+=qTxt(110+i*30,22,c));return art(166,"Breadboard rows a to e, columns 5 to 9, with holes a7 and e7 highlighted",s+qTxt(286,42,"a7")+qTxt(286,146,"e7"))};
+const qPin=(top,mid,bottom,label)=>art(170,label,qTxt(120,14,top)+aw("M120 22V148M120 85H220")+ar(111,32,18,36)+qTxt(60,54,mid)+`<circle cx="120" cy="105" r="3"/><circle cx="120" cy="132" r="3"/><rect x="110" y="108" width="20" height="21" style="fill:var(--card)"/>`+aw("M120 105L138 126")+qTxt(70,122,"button")+ad(120,85)+qTxt(255,89,"pin D2 = ?")+qTxt(120,163,bottom));
+const box2=(x,y,w,t)=>`<rect x="${x}" y="${y}" width="${w}" height="34" rx="6" style="fill:var(--card);stroke:currentColor"/>`+qTxt(x+w/2,y+21,t);
+/* [part of the question, drawing] */
+const QPICS=[
+["LED drops 2 V, resistor is 220",()=>qChain("5 V",[["r","220 Ω"],["led","2 V"]],"GND","current = ?")],
+["a7 and e7",qBoard],
+["delay(1000) makes",()=>qCode(["digitalWrite(13, HIGH);","delay(1000);","digitalWrite(13, LOW);"])],
+["How often does setup",()=>qCode(["void setup() { /* ... */ }","void loop()  { /* ... */ }"])],
+["each LED its own resistor",()=>qPar("pins D8, D9, D10",["220 Ω + LED","220 Ω + LED","220 Ω + LED"])],
+["With INPUT_PULLUP and the button",()=>qPin("5 V (inside the chip)","pull-up","GND","Button from pin D2 to ground with the internal pull-up")],
+["A pull-down resistor connects",()=>art(110,"An input pin with a pull-down resistor whose far end is unknown",qTxt(40,54,"input pin")+aw("M75 50H250")+ar(130,41,50,18)+qTxt(275,56,"?",'style="font-size:22px;font-weight:700"')+qTxt(155,30,"pull-down"))],
+["An LED wired backwards",()=>qChain("5 V",[["r","220 Ω"],["rev","LED"]],"GND")],
+["PWM dims",()=>qCode(["analogWrite(9, 64);   // dim","analogWrite(9, 255);  // full"])],
+["In a divider, 5V",()=>qDiv("light sensor","10 kΩ","more light: A0 ?","A0")],
+["divide the echo time",()=>qCode(["long time = pulseIn(6, HIGH);","float cm = time * 0.034 / 2;"])],
+["motor driver from a separate battery",()=>art(120,"A board on one supply and a motor driver on a separate battery, with only the signal wire drawn",box2(20,20,100,"Arduino")+box2(200,20,100,"motor driver")+box2(200,80,100,"battery")+aw("M120 37H200M250 54V80")+qTxt(160,28,"signal")+qTxt(90,100,"what else to join?"))],
+["LED wired from 5V to GND with no resistor",()=>qChain("5 V",[["led","LED"]],"GND")],
+["If loop() turns the LED on",()=>qCode(["void loop() {","  digitalWrite(13, HIGH);","  delay(500);","  digitalWrite(13, LOW);","}"])],
+["Three LEDs share one resistor",()=>art(150,"Three LEDs on pins D8, D9 and D10 joined to one resistor to ground",[["D8",30],["D9",65],["D10",100]].map(([p,y])=>qTxt(30,y+4,p)+aw(`M55 ${y}H190`)+`<path d="M100 ${y-9}L118 ${y}L100 ${y+9}Z" fill="#ff3b3b"/>`+aw(`M118 ${y-9}V${y+9}`)).join("")+aw("M190 30V100M190 65H290")+ar(215,56,44,18)+qTxt(237,48,"220 Ω")+qTxt(300,85,"GND"))],
+["nothing but an open button",()=>art(110,"An input pin connected only to an open button",qTxt(50,54,"pin D2")+aw("M80 50H150M190 50H230")+ad(150,50)+ad(190,50)+aw("M150 50L185 30")+qTxt(170,80,"button open")+qTxt(270,54,"?"))],
+["best first step on a circuit",()=>qChain("D13",[["r","220 Ω"],["led","LED"]],"GND","the LED stays dark")],
+["analogRead gives 0-1023",()=>qCode(["int knob = analogRead(A0);  // 0-1023","analogWrite(9, knob);  // 0-255"])],
+["An LDR alone between",()=>art(100,"A light sensor between 5 volts and pin A0 with nothing else",qTxt(30,54,"5 V")+aw("M50 50H270")+ar(130,41,60,18)+qTxt(160,30,"LDR")+qTxt(292,54,"A0"))],
+["echo time of 1160",()=>art(100,"A distance sensor, an object, and an echo time of 1160 microseconds",box2(14,30,70,"sensor")+box2(236,30,70,"object")+aw("M90 40H230M230 56H90")+qTxt(160,28,"echo time 1160 µs")+qTxt(160,86,"distance = ?"))],
+["signal wire is connected but its GND",()=>art(130,"A servo with signal and 5 volts connected and its ground wire loose",box2(20,45,80,"Arduino")+box2(220,45,80,"servo")+aw("M100 52H220M100 66H220M220 74H175")+qTxt(160,44,"signal")+qTxt(130,80,"5 V")+qTxt(190,96,"GND loose"))],
+["measure between two points",()=>qChain("point A",[["r","1 kΩ"]],"point B")],
+["5 V across 10 kΩ",()=>qChain("5 V",[["r","10 kΩ"]],"GND","current = ?")],
+["but with 330",()=>qChain("5 V",[["r","330 Ω"],["led","2 V"]],"GND","current = ?")],
+["current before R1 is 9",()=>qChain("5 V",[["r","R1"],["r","R2"]],"GND","9 mA goes in. After R2 = ?")],
+["1 kΩ resistors in series across",()=>qChain("5 V",[["r","1 kΩ"],["r","1 kΩ"]],"GND","current = ?")],
+["takes more of the voltage",()=>qChain("5 V",[["r","220 Ω"],["r","330 Ω"]],"GND")],
+["Two red LEDs",()=>qChain("5 V",[["r","220 Ω"],["led","2 V"],["led","2 V"]],"GND","current = ?")],
+["sit between 5 V and GND",()=>qPar("5 V",["1 kΩ","1 kΩ"],"voltage across each = ?")],
+["add a third 1 kΩ branch",()=>qPar("5 V",["1 kΩ","1 kΩ","1 kΩ new"],"first branch current = ?")],
+["220 Ω resistors in parallel",()=>qPar("5 V",["220 Ω","220 Ω"],"total R = ?")],
+["onto ONE pin",()=>qPar("one pin",["220 Ω + LED","220 Ω + LED","220 Ω + LED"],"current from the pin = ?")],
+["R1 = 10 kΩ, R2 = 10 kΩ",()=>qDiv("R1 10 kΩ","R2 10 kΩ")],
+["Make R2 (bottom) much bigger",()=>qDiv("R1","R2 bigger","Vout ?")],
+["1 kΩ (top) and 2 kΩ",()=>qDiv("1 kΩ","2 kΩ")],
+["Ohm's law for current",()=>qChain("V",[["r","R"]],"GND","I = ?")],
+["5 V across 1 kΩ gives",()=>qChain("5 V",[["r","1 kΩ"]],"GND","current = ?")],
+["the resistor's voltage is",()=>qChain("supply",[["r","? V"],["led","LED V"]],"GND")],
+["what is the same in every part",()=>qChain("5 V",[["r","R1"],["r","R2"],["r","R3"]],"GND")],
+["220 Ω and 330 Ω in series make",()=>qChain("A",[["r","220 Ω"],["r","330 Ω"]],"B","total R = ?")],
+["In series, the voltage drops",()=>qChain("5 V",[["r","V1 = ?"],["r","V2 = ?"]],"GND")],
+["same across every branch",()=>qPar("5 V",["R1","R2"])],
+["1 kΩ resistors in parallel make",()=>qPar("5 V",["1 kΩ","1 kΩ"],"total R = ?")],
+["another parallel branch makes",()=>qPar("5 V",["R1","R2","new"],"total current ?")],
+["Vout of a divider",()=>qDiv("top","bottom","Vout = ?")],
+["Two equal resistors on 5 V",()=>qDiv("R","R")]];
+const qpic=q=>{const hit=QPICS.find(p=>q.includes(p[0])),v=hit&&hit[1]();return v?[v]:[]};
