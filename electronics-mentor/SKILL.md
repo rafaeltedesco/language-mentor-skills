@@ -47,9 +47,12 @@ Memory files (read at the start, update at the end):
 ## Path
 LED and Ohm's law, digital output, sequences, digital input and pull-ups, debugging a broken circuit, PWM, analog sensors and dividers, ultrasonic sensor, servo. Then non-blocking code, state machines, transistors and motor drivers, power budgets, a small rover, wireless, and finally an AI model choosing behaviour while the board keeps the safety limits. Every stage ends in a project the learner designs.
 
+## Daily session in the lab
+Today is one guided sequence: recall, new concept, then 1 to 3 lab projects by complexity (simple 1 point, medium 2, hard 3; about 3 points a day). Building a project is mandatory. Every step ends with a Next button that opens the following step, never the Roadmap. Projects passed today count toward the day, and more are optional. Write lessons in short plain sentences, one idea each, and name the pin or part instead of saying 'it'. Code: `challenges/daily-plan.js`.
+
 ## Journal standard (same in every practice journal)
 - **Find the fault (in Practice):** a broken circuit, a virtual multimeter (volts at a point, test a part with power off), then name the cause. Fewer measurements, more stars. A wrong answer keeps the case open with a different fault next time. Code: `challenges/find-the-fault.js`.
-- **Today (home):** lean. The companion, one goal with its percentage, a Start / Continue button above the steps, one mentor line, and 1-4 steps for today picked from saved evidence, in order, with a way back after each step. Nothing else.
+- **Today (home):** lean. The companion, one goal with its percentage, a Start / Continue button above the steps, one mentor line, and today's steps picked from saved evidence, in this order: recall, a new concept, then practice that applies it (a lab, project or case). Steps unlock one at a time, each finished step opens the next one directly, and the day is done only when the practice is done. Nothing else.
 - **Navigation:** bottom tabs, always starting with Today, then Practice and Progress; add Roadmap when the subject has a topic order.
 - **Roadmap:** topics in the order each depends on the one before; per phase, the problems, trade-offs, practice and proof.
 - **Practice:** labs, challenges and free exploration. **Progress:** companion stages, skills and history. Extra modes (such as interviews) get one tab.
