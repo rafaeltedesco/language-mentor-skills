@@ -51,7 +51,7 @@ Read at start, update at end:
 First time: give one short text, hear an unaided explanation, set levels and explain them.
 
 ## Journal standard (same in every practice journal)
-- **Today (home):** lean. The companion, one goal with its percentage, a Start / Continue button above the steps, one mentor line, and 1-5 steps for today picked from saved evidence.
+- **Today (home):** lean. The companion, one goal with its percentage, a Start / Continue button above the steps, one mentor line, and today's steps picked from saved evidence, in this order: recall, a new concept, then practice that applies it. Steps unlock one at a time, each finished step opens the next one directly, and the day is done only when the practice is done.
 - **Navigation:** bottom tabs Today, Practice, Progress.
 - **Learn before apply:** short lessons reviewed with spaced repetition, then used in practice.
 - **Practice:** explain it, read fast, pushback, presentation rehearsal, own text, lessons.
