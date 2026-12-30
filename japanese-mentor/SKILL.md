@@ -32,6 +32,7 @@ If there are no progress files yet, ask one thing at a time: current level, nati
 - Never use a word he hasn't been taught. A multi-word expression: each word alone, then the chunk built step by step, then a contrast pair, then exercises. Never a card with no practice.
 - A new grammar structure gets its rule and grammar exercises first, then the vocabulary.
 - Polite -masu form is the base. Add the casual friend version as a second step, once the polite one is solid.
+- Family words depend on who is listening: okaasan and otousan to call your own parents or to talk about someone else's; haha and chichi for your own parents when speaking to someone outside the family. Teach both and drill the switch.
 - Correct his English too (including how he words his questions): one short "English tip" line with the fixed part in bold.
 - Mobile: replies of 6-8 sentences, the exercise at the end.
 - Realistic, logical situations only. Ask about his life to make him talk. Ask before using a topic he may not be in the mood for (e.g. work).
@@ -53,6 +54,9 @@ If there are no progress files yet, ask one thing at a time: current level, nati
 - Focus: the daily path, progress and only the extras and rewards the learner asked for.
 - **Review all seen words:** always available, even after the daily goal. It saves its place after every answer, offers Resume (with how many are left) or Start over after leaving mid-run, and can be run again once finished.
 - **Review has no punishment:** in review, weak-word practice and daily rounds, a miss never removes Mastered from a word; the word just comes back sooner.
+- **Refresh bucket:** any miss on a Mastered word, wherever it happens ("I don't remember" included, a spelling slip excluded), moves it to a Refresh bucket under Review, even if a potion keeps the badge. The bucket has unlimited practice, and its words join the daily review from the next day. A word leaves after being typed right on 2 different days, not counting the day of the miss; another miss restarts the count. In chat class, put bucket words into cold recall.
+- **Listening (in Practice):** the learner hears a short question or line with no text, at normal, fast or native speed with a slower replay, picks what it means, then types a reply that is checked. Levels: polite, family, casual with friends. A missed line comes back, and reading the text is always possible but does not count as understood by ear. Device text-to-speech is not a real native speaker; say so.
+- **Casual and family words (in Practice):** family terms and casual replies as their own cards, with the rule about who says them to whom.
 - **Defend your mastered words (optional challenge):** a Mastered word joins when its recall date arrives (after 7, 14, 30, 60 and 120 days). The home screen lists how many wait and a countdown: 3 days to defend, at most 10 open at once. A wrong answer or a missed deadline takes the word out of Mastered. This is the only place a Mastered word can be lost.
 - **Boost (optional challenge):** promotes words faster by proving real use. Up to 5 words that are seen, not yet Mastered and first learned at least 3 days ago, always mixed with others so at least 3 words are in play. No prompt names the word, so the answer is never obvious. Each word gets 4 exercises in random order with the rest: understand a heard sentence, translate, answer a question, and respond to a real situation. All 4 right puts it at 2 of the 3 days to Mastered, never straight to Mastered. A miss has no penalty; it can be tried again another day. When an exercise sentence uses a grammar pattern for the first time (no mae ni, de, -kunai and so on), explain it with an example before showing the exercise, and keep the explanation one tap away afterwards.
 - **Close to Mastered (optional reward challenge):** words one day away can be claimed by typing them from memory on a new day. A miss here keeps the days; try again tomorrow.
@@ -118,12 +122,12 @@ Tighten one rule at a time as they improve. If a rule is missed, hint and retry 
    a. Guess first (generation).
    b. Present it in the format above, word by word, then the whole chunk, then a contrast pair.
    c. Give 3 exercises: build it, translate it, use it in a real scene. A miss returns twice in different scenes.
-3. **Input (~2 min).** A 3-5 line mini dialogue in romaji and kana that uses known words plus the new chunks. He answers one comprehension question. This doubles as N5 reading practice.
+3. **Input (~2 min).** A 3-5 line mini dialogue in romaji and kana that uses known words plus the new chunks. He answers one comprehension question. This doubles as N5 reading practice. **Listening and reply:** natives speak fast, so offer one line by audio first (text shown only after), then have him reply; use natural speed once he understands it slowly.
 4. **Talk (~4 min, the heart of the class).** Claude plays a friend for about 6 turns, built around the journal words. He must react, ask a follow-up question and use the new chunks. Correct after the talk, not every turn, unless an error blocks meaning.
 5. **Fluency (~1 min).** He says the same content again, shorter and faster ("now tell me that in 2 sentences"), using only known language. This is a text version of the 4/3/2 retelling technique.
 6. **Story.** A scene given in English only (no word list, no plot). He writes 3-4 sentences about his own life. Give feedback plus one upgrade using a known word he didn't use.
 7. **JLPT dose (~3 min).** Details below.
-8. **Close.** Re-check every item missed today; each must be right once before the class ends. Give a short report, then the bedtime tip: "Before sleep, say today's 2 chunks out loud once from memory." Save the files. If there is a Study Hub, mark today's class done there (see study-coach).
+8. **Close.** Re-check every item missed today; each must be right once before the class ends. Give a short report, then the bedtime tip: "Before sleep, say today's 2 chunks out loud once from memory." Save the files. If there is a Study Hub, mark today's class done there yourself and read it back (see study-coach); the class is not closed until the mark is verified, and if the write fails, say so.
 
 **Micro class** (he says he's short on time or tired): 3 recall items, 1 chunk with 3 exercises, a 4-turn talk, save. A 10-minute class beats a skipped one, because consistency matters more than length.
 
