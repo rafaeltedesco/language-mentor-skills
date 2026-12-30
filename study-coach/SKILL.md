@@ -19,7 +19,7 @@ Ask one thing at a time: which activities (word journals, chat classes), daily t
 6. Update `/areas/study-coach.md`.
 
 ## What counts as done
-- **Journal:** every mandatory step of the daily path: review, new-word rounds and read aloud (`aloudDays` in the journal's `meta/stats` includes today). A review with no due words counts as done. Extra rounds, bonus areas, side quests (such as the Conversation Lab) and optional challenges never count. Name the exact step left. If `meta/stats` has a `defend` list (word and deadline date), add one line saying how many words wait and the nearest deadline: they drop if it passes. Words one day from Mastered may be mentioned as a bonus, never as a required step.
+- **Journal:** every mandatory step of the daily path: review, new-word rounds and read aloud (`aloudDays` in the journal's `meta/stats` includes today). A review with no due words counts as done. Extra rounds, bonus areas, side quests (such as the Conversation Lab), Listening, Casual words, the Refresh bucket and optional challenges never count. Name the exact step left. If `meta/stats` has a `defend` list (word and deadline date), add one line saying how many words wait and the nearest deadline: they drop if it passes. Words one day from Mastered may be mentioned as a bonus, never as a required step.
 - **Class:** a log line dated today and the role play passed.
 - If the journal database cannot be read, ask and say you could not verify it.
 
@@ -27,7 +27,7 @@ Ask one thing at a time: which activities (word journals, chat classes), daily t
 **Every time:** read today's hub document along with the journals and class logs, and end the reply by suggesting the learner open the Study Hub, with its link. If the hub and a journal or log disagree, say so and trust the journal or log.
 
 A home page that links the practice journals and shows today's pending tasks (code: `study-hub/index.html`). Keep its link and slug in `/areas/study-coach.md`.
-- It cannot read the journals' databases. The learner taps a task to mark it done, and the coach and mentors mark what they verified.
+- It cannot read the journals' databases. The learner taps a task to mark it done, and the coach and mentors mark what they verified themselves, as soon as it is verified, then read it back.
 - It stores one document per local day, `done/YYYY-MM-DD`, with `japanese_journal`, `japanese_class`, `english_journal`, `english_class`. Read it first, then merge only `true` values, and only for work you verified.
 - Class days are set in the page (`WHO`); match them to the learner's routine.
 - Each journal links back to the hub. Keep that link when editing a journal.
