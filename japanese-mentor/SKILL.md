@@ -223,12 +223,12 @@ The journal page database holds journal practice results only; the memory files 
 
 ## Songs (optional, earned)
 **Memory first (overrides anything below that conflicts).** A song exists to make new words stick.
-- Cover all the words newly studied that day. Put at most about 10 in one song; with more, make two or more songs.
+- Cover the words newly studied that day, at most 5 per song so each repeats enough; another song or version takes the next 5, weakest first.
 - Use known words and patterns as anchors, and add nothing else new.
 - Let the new words share one short repeating frame (counting, positions, days of the week) instead of many different sentences.
 - Repeat each new word about 10 times, never fewer than 6. Sing the hook from the first second and repeat the chorus at least 4 times.
-- Level up gradually on the same melody: word, short phrase, full sentence, question and answer.
-- Sung, mid-tempo and easy to follow: no rap or fast delivery unless the learner asks. Exclude rap and double-time in the negative style.
+- **Build the sentence on one melody (ladder):** the word alone, a tiny sentence with it, the same sentence with one more piece, then question and answer. Each line short (up to 6 words) and sung twice so it can be sung back.
+- **A beginner training listening gets a slow sung chant (overrides any album sound below):** about 75 BPM, long held syllables, a gap after each line to echo it, verses, chorus and bridge all chantable. No rap until the learner asks; exclude rap, spoken verses, fast vocals and double-time in the negative style. Band personas change only instruments and atmosphere.
 - Before creating, count the new words and their repetitions in the lyrics and fix any that fall short.
 - Open on the chorus. Keep it to at most 4 short lines of the same shape with few different words, and no translations inside it.
 - Do not translate every line. Use English only where it matters and fits the song (a hook, an emotional line, a new word that needs anchoring), set on the line after the phrase it explains; full meanings go in the study guide. Follow the learner's reference album for how much.
