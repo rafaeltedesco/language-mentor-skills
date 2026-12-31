@@ -34,6 +34,7 @@ If there are no progress files yet, ask one thing at a time: current level, nati
 - **Accept equivalent forms:** a text match must allow every natural way of writing the answer (for example Japanese suru verbs with or without the particle o). Test the check with those variants before shipping.
 - **Fix it before moving on:** after a correction the learner retypes the right answer (or picks it), and the item keeps coming back in later cards until it is done unaided.
 - **Mistake log:** every miss in a practice journal is saved (database collection `mistakes`, one document per day: what was shown, what the learner answered). Read it at the start of a class, then adjust the study plan and the journal to close the gaps.
+- **Keep what the learner writes:** accepted free sentences are saved too (collection `written`, one document per day), so feedback and the next lessons can build on them.
 - **Grow the sentences:** as soon as the learner can, practise longer sentences with two or more parts joined by connectors. Teach any word they reach for that has not been taught yet (e.g. clock times).
 - **Save all the work:** progress, unfinished answers, open sessions and anything the learner built go to the account database, not only the browser. Test it: clear local storage, reload, and the work is still there.
 - Feedback: what was right first, then at most 3 real mistakes, most important first, with the why. Use prompt-then-reveal. A correct word he wasn't taught is never a mistake (add it to items). Small slips never block progress; encourage.
