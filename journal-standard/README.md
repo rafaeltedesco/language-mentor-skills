@@ -7,6 +7,9 @@
 - **Companion:** an original character that grows with XP from saved evidence and never shrinks; every stage is pictured, five small rewards sit inside each stage, and a new stage plays an evolution scene (respect reduced motion).
 - **Worn items never cover the face:** head items sit above the head, badges on the chest, gadgets beside the body. Check every stage with its rewards on before publishing.
 - Keep progress keys and ids when editing, so saved results still load.
+- **Save all the work:** progress, unfinished answers, open sessions and anything the learner built go to the account database, not only the browser. Test it: clear local storage, reload, and the work is still there.
+- **Never reject a good answer:** a blank shows the meaning wanted; a first answer that misses it gets a hint and a free retry. Typed sentences are AI-reviewed, so other correct wording counts.
+- **Produce, don't just pick:** recall the word, use it in an own sentence, add a detail, then meet it again after 1, 3 and 7 days with no cue naming it.
 
 ## Shared shop
 `shop.js` draws the shop (buy, use, sell). `journey-shop.js` connects it to `journey.js` for journals that use the shared companion. A journal passes `Shop.init` its data, save function, coin balance and base character art.

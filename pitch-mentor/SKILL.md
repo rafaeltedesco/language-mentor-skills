@@ -59,3 +59,6 @@ First time: give one short text, hear an unaided explanation, set levels and exp
 - **Companion:** grows with XP from saved evidence and never shrinks.
 - **Worn items never cover the face:** head items sit above the head, badges on the chest, gadgets beside the body. Check every stage with its rewards on before publishing.
 - The page needs the `db`, `sample` and `dictation` capabilities. Keep progress keys and ids when editing. Code: `journal/`.
+
+## Journal rule
+- **Save all the work:** progress, unfinished answers, open sessions and anything the learner built go to the account database, not only the browser. Test it: clear local storage, reload, and the work is still there.

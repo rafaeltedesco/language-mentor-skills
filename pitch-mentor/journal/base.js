@@ -17,6 +17,14 @@ const save=(p,d)=>{S[p]={...d,at:new Date().toISOString()};local();write(p)};
 const get=id=>S["progress/"+id]||{};
 const all=pre=>Object.entries(S).filter(([k])=>k.startsWith("progress/"+pre)).map(([k,v])=>({path:k,...v}));
 const draft={get:k=>{try{return localStorage.getItem(LS+"-d-"+k)||""}catch(e){return""}},set:(k,v)=>{try{v?localStorage.setItem(LS+"-d-"+k,v):localStorage.removeItem(LS+"-d-"+k)}catch(e){}}};
+/* work in progress (answers, sessions) follows the account, not only this browser. Newest edit wins */
+const DP=LS+"-d-",DT=LS+"-draft-times";let dtimes={},dtimer=0;try{dtimes=JSON.parse(localStorage.getItem(DT)||"{}")}catch(e){}
+const dkeep=()=>{try{localStorage.setItem(DT,JSON.stringify(dtimes))}catch(e){}};
+const dpush=()=>{clearTimeout(dtimer);dtimer=setTimeout(()=>{if(!ready||!db)return;const v={};Object.keys(dtimes).forEach(k=>v[k]=[draft.get(k),dtimes[k]]);db.doc("drafts/me").set({v:JSON.stringify(v)}).catch(e=>console.error(e))},800)};
+const setLocal=draft.set;draft.set=(k,v)=>{setLocal(k,v);dtimes[k]=Date.now();dkeep();dpush()};
+async function draftSync(){try{const s=await db.doc("drafts/me").get(),cloud=s.exists?JSON.parse(s.data().v):{};
+try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k.startsWith(DP)&&!dtimes[k.slice(DP.length)])dtimes[k.slice(DP.length)]=1}}catch(e){}
+Object.entries(cloud).forEach(([k,[v,t]])=>{if(t>(dtimes[k]||0)){setLocal(k,v);dtimes[k]=t}});dkeep();setTimeout(dpush,0)}catch(e){console.error(e)}}
 const area=(key,label,rows,hint)=>{const w=el("label",null,"field"),t=document.createElement("textarea");t.rows=rows;t.value=draft.get(key);t.oninput=()=>draft.set(key,t.value);add(w,el("span",label),hint&&el("small",hint),t);w.input=t;return w};
 /* Claude */
 let askState="wait";
