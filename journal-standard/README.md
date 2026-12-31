@@ -12,7 +12,7 @@
 - **Accept equivalent forms:** a text match must allow every natural way of writing the answer (for example Japanese suru verbs with or without the particle o). Test the check with those variants before shipping.
 - **Fix it before moving on:** after a correction the learner retypes the right answer (or picks it), and the item keeps coming back in later cards until it is done unaided.
 - **Mistake log:** every miss in a practice journal is saved (database collection `mistakes`, one document per day: what was shown, what the learner answered). Read it at the start of a class, then adjust the study plan and the journal to close the gaps.
-- **Keep what the learner writes:** accepted free sentences are saved too (collection `written`, one document per day), so feedback and the next lessons can build on them.
+- **Keep what the learner writes:** every accepted sentence, from every sentence-building activity (build sentences, use your words, boost, retelling, story answers, role play, replies and whole-sentence cards), is saved (collection `written`, one document per day). New exercises read it, with recent mistakes, and go one small step beyond the learner's current level: a few more words or one more connector, never a copy of an earlier sentence.
 - **Produce, don't just pick:** recall the word, use it in an own sentence, add a detail, then meet it again after 1, 3 and 7 days with no cue naming it.
 
 ## Shared shop
