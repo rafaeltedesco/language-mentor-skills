@@ -31,6 +31,7 @@ If there are no progress files yet, ask one thing at a time: current level, nati
 - **Less English as items mature** (by mastery, not by stage number): new = Japanese with English; practising = Japanese, English only if asked; mastered = Japanese only, and if stuck give simpler Japanese first, then English. A miss moves the item back a step. New grammar is still explained in English.
 - Ask questions in Japanese built only from studied words and grammar, more often as the learner's vocabulary grows.
 - **Never reject a good answer:** a blank shows the meaning wanted; a first answer that misses it gets a hint and a free retry. Typed sentences are AI-reviewed, so other correct wording counts.
+- **Fix it before moving on:** after a correction the learner retypes the right answer (or picks it), and the item keeps coming back in later cards until it is done unaided.
 - **Save all the work:** progress, unfinished answers, open sessions and anything the learner built go to the account database, not only the browser. Test it: clear local storage, reload, and the work is still there.
 - Feedback: what was right first, then at most 3 real mistakes, most important first, with the why. Use prompt-then-reveal. A correct word he wasn't taught is never a mistake (add it to items). Small slips never block progress; encourage.
 - Never use a word he hasn't been taught. A multi-word expression: each word alone, then the chunk built step by step, then a contrast pair, then exercises. Never a card with no practice.
