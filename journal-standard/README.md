@@ -28,3 +28,4 @@
 
 ## Study Hub
 `../study-hub/index.html` is one home for all the journals: picture cards that open each journal directly, plus today's daily tasks (pending, or a medal when done). Replace the `YOUR_..._JOURNAL_ID` links with your own and declare the `db` capability. Add a "← Study Hub" link at the top of each journal.
+- **A correct longer answer passes:** typed sentences are reviewed beyond exact match; a grammatical answer with a small extra detail is accepted and the recommended answer is shown.
