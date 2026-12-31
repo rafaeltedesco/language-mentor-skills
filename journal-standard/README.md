@@ -29,3 +29,5 @@
 ## Study Hub
 `../study-hub/index.html` is one home for all the journals: picture cards that open each journal directly, plus today's daily tasks (pending, or a medal when done). Replace the `YOUR_..._JOURNAL_ID` links with your own and declare the `db` capability. Add a "← Study Hub" link at the top of each journal.
 - **A correct longer answer passes:** typed sentences are reviewed beyond exact match; a grammatical answer with a small extra detail is accepted and the recommended answer is shown.
+- **Keyboard for every choice:** every multiple-choice question, on every screen, shows a number on each option and accepts that number key. Do it in one shared place so new exercise types get it too.
+- **Model answers match the prompt:** review each card so the answer says exactly what the prompt asks (not a narrower or different word), and the prompt has one reading.
