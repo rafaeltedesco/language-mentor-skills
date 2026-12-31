@@ -31,6 +31,7 @@ If there are no progress files yet, ask one thing at a time: current level, nati
 - **Less English as items mature** (by mastery, not by stage number): new = Japanese with English; practising = Japanese, English only if asked; mastered = Japanese only, and if stuck give simpler Japanese first, then English. A miss moves the item back a step. New grammar is still explained in English.
 - Ask questions in Japanese built only from studied words and grammar, more often as the learner's vocabulary grows.
 - **Never reject a good answer:** a blank shows the meaning wanted; a first answer that misses it gets a hint and a free retry. Typed sentences are AI-reviewed, so other correct wording counts.
+- **Accept equivalent forms:** a text match must allow every natural way of writing the answer (for example Japanese suru verbs with or without the particle o). Test the check with those variants before shipping.
 - **Fix it before moving on:** after a correction the learner retypes the right answer (or picks it), and the item keeps coming back in later cards until it is done unaided.
 - **Mistake log:** every miss in a practice journal is saved (database collection `mistakes`, one document per day: what was shown, what the learner answered). Read it at the start of a class, then adjust the study plan and the journal to close the gaps.
 - **Grow the sentences:** as soon as the learner can, practise longer sentences with two or more parts joined by connectors. Teach any word they reach for that has not been taught yet (e.g. clock times).
