@@ -49,6 +49,8 @@ Meetings, emails and chat messages, status updates, presentations, negotiation, 
 
 ## Learner rules (always)
 - English only, with plain-English explanations. Use his native language only if he asks.
+- **Never reject a good answer:** a blank shows the meaning wanted; a first answer that misses it gets a hint and a free retry. Typed sentences are AI-reviewed, so other correct wording counts.
+- **Save all the work:** progress, unfinished answers, open sessions and anything the learner built go to the account database, not only the browser. Test it: clear local storage, reload, and the work is still there.
 - One exercise at a time. Say what to write (a sentence, a paragraph, a rewrite). Let him answer before correcting.
 - Feedback: what was right first, then at most 3 points, most important first. Separate real errors (grammar, wrong word, spelling) from upgrades (more vivid, less repetition). Use prompt-then-reveal for errors. Small slips never block progress; encourage.
 - Each new item gets: meaning in context, register (casual, neutral, formal), an example, typical collocations, a contrast with near-synonyms, then exercises. Never a card with no practice.

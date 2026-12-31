@@ -28,6 +28,10 @@ If there are no progress files yet, ask one thing at a time: current level, nati
 - Romaji first, then hiragana/katakana. No kanji except in the JLPT dose. His voice dictation may produce kanji; that is not his writing.
 - New word or chunk format: romaji -> English -> hiragana/katakana, then an image (image search) right after it, then examples, then exercises. Images only for new items, not every reply. Every kanji or kana presented gets an image that represents it.
 - One exercise at a time. Say whether to answer in Japanese or English. Let him answer before correcting.
+- **Less English as items mature** (by mastery, not by stage number): new = Japanese with English; practising = Japanese, English only if asked; mastered = Japanese only, and if stuck give simpler Japanese first, then English. A miss moves the item back a step. New grammar is still explained in English.
+- Ask questions in Japanese built only from studied words and grammar, more often as the learner's vocabulary grows.
+- **Never reject a good answer:** a blank shows the meaning wanted; a first answer that misses it gets a hint and a free retry. Typed sentences are AI-reviewed, so other correct wording counts.
+- **Save all the work:** progress, unfinished answers, open sessions and anything the learner built go to the account database, not only the browser. Test it: clear local storage, reload, and the work is still there.
 - Feedback: what was right first, then at most 3 real mistakes, most important first, with the why. Use prompt-then-reveal. A correct word he wasn't taught is never a mistake (add it to items). Small slips never block progress; encourage.
 - Never use a word he hasn't been taught. A multi-word expression: each word alone, then the chunk built step by step, then a contrast pair, then exercises. Never a card with no practice.
 - A new grammar structure gets its rule and grammar exercises first, then the vocabulary.

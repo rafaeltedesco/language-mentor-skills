@@ -156,5 +156,5 @@ journeyShop(PET,{data:()=>S["progress/shop"]||(S["progress/shop"]={}),save:()=>s
 function shopPage(){add($,back("Progress",me),...Shop.page())}
 go(today);
 (async()=>{let d=null;try{d=await window.claude?.use("db")||null}catch(e){}if(!d){ready=true;return}
-try{const p=await d.collection("progress").get();db=d;const seen={};p.docs.forEach(x=>{const k="progress/"+x.id,v={...x.data()};seen[k]=v.at||"";if(!S[k]||(v.at||"")>(S[k].at||""))S[k]=v});ready=true;Object.keys(S).forEach(k=>{if(!(k in seen)||(S[k].at||"")>seen[k])write(k)});local();if([today,me,practice].includes(current))go(current);else bar()}
+try{const p=await d.collection("progress").get();db=d;await draftSync();const seen={};p.docs.forEach(x=>{const k="progress/"+x.id,v={...x.data()};seen[k]=v.at||"";if(!S[k]||(v.at||"")>(S[k].at||""))S[k]=v});ready=true;Object.keys(S).forEach(k=>{if(!(k in seen)||(S[k].at||"")>seen[k])write(k)});local();if([today,me,practice].includes(current))go(current);else bar()}
 catch(e){ready=true;toast("I couldn't load your saved progress. This device's copy is shown.")}})();
